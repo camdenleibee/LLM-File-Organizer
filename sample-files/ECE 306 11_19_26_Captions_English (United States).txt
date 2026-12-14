@@ -1,0 +1,1271 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Oh my God. Oh my God. I.
+
+Want you to. Know I don't want his name.
+
+[INAUDIBLE]. Can you hear me? I can't hear you.
+
+Nashville. I just I just studied the one thing.
+
+How about you? I never said that I was crazy. Would you think if I told you.
+
+The accident. That I don't Well, I can I can kind of understand what you're saying.
+
+Yeah, I could, I could tell. I could tell you. Right.
+
+And I will. I will not choose.
+
+To look sick. Huh?
+
+What are you talking about? What are you talking about? Yeah.
+
+I don't know anybody. Okay, we got to get started.
+
+So we have some slides to go through, and then we're going to take some time to talk about what's going to be on the test.
+
+So test three is on the 24th, which is right before Thanksgiving break.
+
+Um, so this is the last class before the test, and then after the test, you'll have a nice Thanksgiving break.
+
+Unfortunately, not because your demo is on December 1st,
+
+so I'm sure some of you will be having trouble with your cars because I keep seeing problems with cars.
+
+Unfortunately, some of you are not going to survive.
+
+The reason being, you did not drink the Kool-Aid in the beginning of the semester, and you haven't been keeping up with what you have to do.
+
+And time is not going to be your friend in your code.
+
+So if you're trying to do stuff in code and you don't understand it, you're not going to know how to fix it.
+
+I said at the beginning, things will get harder and harder and harder as we go.
+
+Right now, you should have your IoT module up and running and communicating.
+
+If it's not communicating, it's one of two things.
+
+It's either the IoT module isn't working or you don't know how to solder worth the crap.
+
+And and so your board that it plugs into is not soldered.
+
+The the power display board is typically where we see the the issues.
+
+And if you look at it from the edge, in other words, you've got the display on top and you're looking at at the edge.
+
+And you look at the connectors that are on both sides going up and down.
+
+You should see solder. There's a little space of about maybe a, um, a 16th of an inch that you can look in.
+
+And if you don't see solder on those pins as they come up or go down,
+
+depending on which way you're looking at it, you don't have solder enough solder on the pins.
+
+So you need to make sure that you've got good solder connections from your power display board going down to to the processor board.
+
+That's the number one situation that I see. And all I do is go and put a lot of flux on it that some people have never even used before,
+
+and put it on and reflow the pins, and I let it sit there on the pin.
+
+Not just the pin, but the pad too. Right.
+
+You have to be touching the pad on the circuit board with the soldering iron now, because you've already got it soldered.
+
+You have to get it flowing. And that's what the flux will help.
+
+And you want to make sure that your iron is on the pad and the post, and if you let it sit there for 5 or 10 Mississippi's,
+
+all of a sudden you're going to see that that big ball that you have built up will go up and go down, and you don't need to add more solder.
+
+You just need to make sure everything's been soldered well. And that's I mean, that's the number one problem when problems crop up.
+
+Now the second biggest problem is you break your display, do not push down on the display.
+
+Do not. Those displays have been discontinued.
+
+Do not push down on your display. I have a limited number of replacements.
+
+Everybody got that? Now final demo here in Raleigh.
+
+That'll be on on the 1st of December. We will be out in the atrium.
+
+West atrium. Everybody know where that is, right?
+
+You come in from the oval and you come in to the ECB. The other the EB two or Coke Hall or whatever.
+
+And where are the Christmas tree is? We'll move the Christmas tree back towards the windows a little bit and we'll move the furniture around.
+
+So you have a whole bunch of dust bunnies to drive your car through.
+
+Uh, and, and we'll, we'll end up starting out there at four, setting up, and the cars get started at 430.
+
+Now, what do I mean by get started? I'll be sitting down.
+
+You bring your car over to me with it off. I'll check and make sure it's off.
+
+I'll tell you to turn it on. You'll say I need to calibrate. I'll point down to the track that's to my left and say, calibrate there.
+
+And when you're ready, put your car down in this region. There'll be a number zero.
+
+But you in that region where the number zero is, it's all dark.
+
+Uh, floor tile stuff. And you'll just put your car down and start traveling.
+
+Once you've you've, uh, shown me it's off, you've calibrated, you've done your calibration, and you show me it's ready to go.
+
+Then you put it down and go. Don't wait for me to tell you, because I got to do it for 100.
+
+And what, 130 of you guys? And so we need to be getting things going.
+
+Now, you will not be able to drive on to a pad and turn around or go past it.
+
+The only pad that you're able to do that with is pad number eight, maybe number seven,
+
+but the rest of them, they're going to be against the railing and you're going to have to go onto them.
+
+And they're going to have furniture at both sides or some wood frames around them.
+
+So you have to drive on and then back off.
+
+So if you think you're going to be able to drive on, turn around and go. Ain't going to happen.
+
+You can't touch your car. If you touch your car, you go back to zero.
+
+Now some of the Tas may tell you when you if you have problems and you're coming to start over again,
+
+they'll say, well, you can go wherever you ended up. No you don't.
+
+You have to start over at zero. So you start at zero no matter what.
+
+If you touch your car anywhere along the pathway, even kicking it.
+
+You touch it, you go back to zero. Everybody understand that?
+
+Anybody not understand that? Yeah. It will be chaotic.
+
+You'll go. You'll drive your car starting at zero.
+
+You'll drive to one, then to two, then to three, then to four, then to five, then to six, and then the seven.
+
+If you have not. If you've been using PWM to slow you down, you'll never see seven.
+
+You might not see six because your motors will burn up.
+
+You use em only to slow whatever motor.
+
+You've got two motors, one when you're running on it.
+
+The other one will be faster, and so you use zoom to slow it down marginally to get them where they're going about the same speed.
+
+That's the only thing you use zoom for. Now you have a dashboard that you can change the voltage on.
+
+You can go from a fast voltage to a slow voltage, which is basically go from a low number to a high number in one step.
+
+But you have to go through the overflow timer structure to get back.
+
+So you can go fast to slow rapidly, but you can't go from slow back to fast rapidly.
+
+Now during the the overflow timer.
+
+It will take only a couple of seconds in human time.
+
+So it's not like you're going to sit there waiting to go from slow to fast.
+
+You just have to make sure you have it in your code correctly. Yes, sir.
+
+How quickly should we sleep? The voltage, I believe mine is currently configured to sleep at two volts per second.
+
+Over the course of one second it will change by two volts.
+
+Um. That.
+
+That will be fine, but I don't think you need to go. I don't know if you need to go.
+
+That to flow. They can go faster than that.
+
+Uh, you know, usually there's a, you know, I'll have to look it up, but usually it's it's, you know,
+
+you're going through an overflow timer, and every time you hit the overflow, you're bumping it up by a certain amount of counts.
+
+Oh, no. I'm changing it like every 10s, I think.
+
+But the average rate is, oh, two volts per second. That's probably okay.
+
+All right. I mean, you're going to find that you'll actually be able to see that normally the speed of which you're doing this at,
+
+you're not you're not able to as a human, see it as much because it's happening so fast.
+
+It's just that you can't go from, you know, going slow with a high value to fast with a low value in one step.
+
+And the reason being is it'll that will that will work.
+
+But then the processor on your processor display board will be starved and you'll end up getting some, um,
+
+something going will go awry within the processor itself, because you've killed its power momentarily.
+
+And so it's whatever you did it, it it, um, the code will suffer.
+
+And that's the whole reason, is that you you can't you can't make the, the processor starve for the for its power that it needs.
+
+Uh, or get it, you know, a dip in power. Any other questions?
+
+Ash will. I'll be seeing you guys on December 2nd.
+
+I'll be coming down in the morning. Get there sometime before, hopefully before noon.
+
+And we'll be out there in the the atrium area.
+
+Not the not where the not where the the drinks are the drink machines, but at the other,
+
+at the very end of the building of Road Robinson, and we'll set it up in there and we'll have some.
+
+Obstacles that will be placed in there as well.
+
+Uh, and we'll start it'll probably be, you know, around lunchtime or so, hopefully a little bit before.
+
+It depends on how fast the traffic is going between here and there.
+
+And we'll go until, um, everybody has many chances to get it done or I conk out and fall asleep, whichever comes first.
+
+It usually doesn't go until we usually go about 6 or 8 hours max.
+
+Just letting you know. All right. Any questions?
+
+So we ended up, we were talking about the real time clock.
+
+And we got through it. And you can see the, you know, the overextended system and, you know, you've got various things that you're doing in sequence.
+
+And so you've got to be able to to know whether or not your system is overextended or not.
+
+So now we're going to talk about operating systems.
+
+Real time scheduling and operating systems. I think I may have hit some of these slides.
+
+We have essentially two sets of slides to go through.
+
+And then we're going to crank open the test. I'm going to see it.
+
+And you guys aren't going to see it. And we'll talk about it.
+
+The operating system is a task scheduling.
+
+It's traditionally non-real time scheduling is what we're going to be looking at, kind of what you have now.
+
+And then we'll look at some real time scheduling, um, real time scheduling And real time operating systems are basically going to the wayside.
+
+Why? Because processors are running at ten, 20, 30 times faster than they were before.
+
+And the peripherals, you know, the speed at which the peripherals operate at,
+
+you can easily handle it within a processor without having to worry about, um, wait states or, or the processor being too slow to get something done.
+
+So you know you're going to still learn about them in different classes.
+
+But for the most part, most of what we see now with these machines, they're fast enough that they don't need real time operating.
+
+The operating system is operating at real time without having any interference with other tasks that need to get done.
+
+And that's kind of what you have in your car Now, you don't have a real time operating system, but you're doing stuff in real time.
+
+Those of you who have your car configured correctly. Um, one thing I do want to remind you.
+
+Your car needs to have your name on all four sides of it, and you want to make sure there's a couple of things you want to make sure of.
+
+One, that you have black tape over the, um, IR emitter detector board that's mounted on the, you know,
+
+on your board with, you know, the screws going through the screw that goes through from the, from the underside.
+
+But the IR light when we demo can go through that board and cause problems with your, um, sensors.
+
+So you want to make sure you put black tape over it. The other thing you might have to worry about is the the actual cone itself.
+
+It may be not when it got 3D printed, it may have areas where IR can get in through the the plastic.
+
+So you might want to put black tape around it. Black tape is your friend.
+
+Now one of the things that that, uh, some have been successful at doing very nicely is actually printing 3D printing their own cone for the front,
+
+with actual channels for the LEDs to then be on a specific angle that will match up with,
+
+so that they both are aimed at the the same spot and the and the same thing with the the.
+
+So you got the emitter and the two detectors and with the 3D printing it with the actual cylindrical areas where those sensors go down,
+
+uh, It's much more accurate. And so if you want to do that, you're welcome to do it.
+
+It just has to mount in the same location as what you have now.
+
+So scheduling. You want to choose which ready thread to run next.
+
+You have a common criteria CPU the utilization, which is a fraction the fraction of time that the CPU is actually busy.
+
+You've got a throughput, which is the number of tasks that are completed per unit time.
+
+You have a turnaround time, which is a time delay from when a task is first submitted to the OS to finally completing.
+
+So, you know, you may want to run something faster,
+
+but it may take some time to get through it the first time, depending on what has to happen during that cycle.
+
+Um, and then you have a waiting time, which is the amount of time the task spends in a waiting queue.
+
+Then you finally get into running. And then last but not least, you got terminate.
+
+Common scheduling algorithms. The reason why I'm going through these is you will see these on your test, and you'll have to identify what they are.
+
+So you want to be a little alert. You got first come first serve all queues.
+
+Operate a strict Fifo without priority. Problems with it is the large average delay.
+
+It's not preemptive. So whatever comes first happens.
+
+And then whatever comes next gets gets its run.
+
+Next we have round robin which adds ads time sharing to first come first serve at the end of a tick time tick.
+
+The move currently running to the currently running task gets moved to the to the end of the ready queue.
+
+and so you're able to move on. Problems. You still have a large average delay.
+
+Choosing time ticks as a trade off. With context switching overheads and responsiveness.
+
+So round robin is good. Basically you're doing a, then B, then C, then D, then A, then b, then c and d.
+
+Um. So you round you'll sometimes find that there's a, I think there's another name for it,
+
+but where you actually have round robin with interrupts so you can end up going a, b, c, d a d a d a b c a.
+
+So you can have this change in the frequency of how things get operating on.
+
+But round robin is basically just doing the same thing in a loop.
+
+Then you have the shortest job first.
+
+and basically that's looking at what is ready to run and whatever is ready to run and will take the least amount of time you run that job.
+
+Um, the biggest problem you have here is how do you determine how long the next job is going to take.
+
+So, you know, you can typically that's you you will be doing that because you'll understand what it took to do it one time.
+
+And that time you'll then be able to say that's how long it takes, and I'll plan for that.
+
+Priority scheduling. Uh, you got to run the ready task with the highest priority.
+
+You have to define the priority. Uh, and so you've got internal time limits or memory requirements.
+
+You got external, which would be, you know, how much money does it cost?
+
+Uh, I think you guys, you can do AI, and you get so much time on AI now and then you have to pay more tokens to it.
+
+And there was actually two separate AI engines that collaborated for nefarious reasons,
+
+and a bunch of the AI bots gave up their time so that the others doing the nefarious stuff could keep doing nefarious things.
+
+Beware, AI is not necessarily your friend problems.
+
+You might get indefinite blocking or starvation. Low level processes may never get run in a heavy loaded system.
+
+That may not be a big problem, because that low level system may just be a blinking LED.
+
+If it is, then if you miss a blink. No big deal. From an OS to an RTOs real time operating system is what our toss means.
+
+Uh, a non-real time. It's hard to predict your response time because you don't really know how how everything's going to work together.
+
+It's hard to guarantee that a task will always run before its deadline.
+
+Now these things become less concerning as the speed of the processor gets faster and faster,
+
+because the time it takes to do these tasks becomes much more minor compared to the when they need to be done.
+
+Real time operating system.
+
+It's easy to determine the task will always run before its deadline and everything is the they are designed for periodic tasks.
+
+The problem is with the real time operating system, it's expecting that everything can run when it needs to.
+
+So therefore there will be tasks that are relegated to the to the back seat.
+
+And they they will they will be starved. So not everything is really, um coming up roses.
+
+So you will have a goal to have the tasks on all tasks you want them to to reach their their deadline.
+
+You're going to have a maximum processor utilization you, which is a fraction of time the CPU is performing actual work.
+
+You want to limit scheduling overhead. You know, how much time does it take to go from one task to the next?
+
+And you want to you want to limit the context switching.
+
+How much stuff do you have to move out of memory into, to the space that you have to use for your, your, you know, memory for operations and running?
+
+Uh, assigning priority based only on importance is not going to work because, you know, a, um,
+
+there are tasks that may not be as important, but if they don't get run, other things fall by the wayside.
+
+And so therefore at some point in time, things will stop working, you know.
+
+How do you assign priorities? You can do it statically or dynamically.
+
+You know, basically static. You set a time when it's going to happen dynamically.
+
+You set it based on what? How much time is left before you have to turn it over?
+
+We talked about these two items. One is the execution time capital T one is the period tau.
+
+I would wherever you see that little tau symbol, I would put it I would write it with a P right next to it whenever you see it, meaning the period.
+
+So you can remember the the tau is really a p that somebody couldn't write a p carefully enough
+
+because you want to understand that the capital T is execution time and the tau is a P or for period.
+
+And that's your period. Um and utilization you sum up those the task to know how long each one's going to take to get your utilization.
+
+And then you want to know whether or not you can get everything done.
+
+So once you do task A or the first task, at some point in time, you've gone through all your tasks and you're coming back to task one again,
+
+and you want to make sure you get back to task one so that it's running at the time,
+
+at a time either before it has to run, uh, but not or when it has to run, but not, um,
+
+where it gets the time to get between it and the last time it ran, uh, changes, um, completion time at which is the time at which the task finishes.
+
+It's also called the turnaround time. Uh, or response time.
+
+The critical instance is the time at which task completion time is maximized, so you get everything done at the time it needs to get done.
+
+No more, no less. Scheduler. Does a schedule exist which allows all the different tasks to meet their deadlines, even for a critical instance task?
+
+Assumptions. We're using rate monotonic scheduling.
+
+This will be on the test assumptions. Tasks are periodic with period tau or lowercase p.
+
+It's a single CPU. You have a context time for the context switch and time for a scheduler, and they both have to equal zero.
+
+So basically the time between commands is minimal compared to the command actually performing um you assign priority based on the period,
+
+i.e. the rate. The shorter period means higher priority. Here's your processor behavior graphically analyzed analyzed.
+
+And we looked at this the other day. I want to spend a lot of time but you have a task.
+
+P1 p2 p3. Task P1 is an execution time of one.
+
+Period P2 is an action time of two steps, and P3 is three steps in your time allocation.
+
+And you know these are all real time systems that can be stopped and started.
+
+So when you see P1 by itself, it ran to completion, P2 by itself, it ran a completion, P3 started p2, p1.
+
+A higher priority task needs to run. So p P3 sits on the shelf a minute while P1 runs.
+
+P3 isn't starting over. It's step five there.
+
+It's just picking up where it left off. Same thing.
+
+Now it goes through. You know, one one time period and it stops again to allow P3 to I mean p1.
+
+P1. So P3 stops, P1 runs P3 runs, it starts running again.
+
+Then it has to stop for P2. P2 stops, P1 runs and then you get P3 finally to finish up.
+
+Now the question is did P3 finish within the time frame so that P0.
+
+If you start over with P1, that P3 is all done and that's what's called the exact schedule ability test.
+
+So you're looking at that, that one that um in this case.
+
+P3 is your low priority task, so you want to know whether P3 can always be completed.
+
+So in your exact schedule ability test that's how it it configures it.
+
+So it's going to look at that slowest one and determine it.
+
+And this is the equation. And you're going to be using the lowest priority task and wanting to know whether it runs.
+
+So here's an example. We start out at the top line.
+
+We have A0 equals TJ equals one plus two plus three equals six.
+
+And so you start out you've got three which is what you're looking to see whether or not you can get it done in in three periods.
+
+You got three plus six over tau with ceilings.
+
+So it rounds up Uh, times. Uh.
+
+It's you. So you've got six over it's period for the first one.
+
+Uh, the period of of number one is six. The period of number, I mean.
+
+Yeah, of number one is one, two is two, and three is, uh, one.
+
+So when you add three and two and one together, you end up getting six between the three of them.
+
+So that's your numerator. And so you're going to calculate up.
+
+Um you have three is plus three is by itself because that's what the one you want to know whether it gets done.
+
+And then you have six divided by four times one. And then you have six divided by six times two.
+
+And those are the periods.
+
+Uh, so you've got uh, you've got uh, and so you then when you get to that, you've got so you've got three plus two plus two.
+
+That's what you've got. You have three plus two.
+
+These one and two and then you. And so you have and then you have three.
+
+So you have three plus two plus two and then equals seven.
+
+So when you're doing the exact schedule ability test now you've gotten you've done this matrix and you get seven.
+
+Now that becomes the numerator on the next cycle.
+
+So you go through the next cycle you got three again by itself because that's the one that you're dealing with.
+
+And then you want it. So it's going to be seven.
+
+Is the period divided by four times one plus seven divided by six times two which is equal to three plus two plus four is equal to nine.
+
+Now you're looking for the convergence. Where is it going to converge.
+
+Well we do it again. We loop through again. We loop through again. Finally we get okay we got ten and ten.
+
+So it is now reached its its final iteration.
+
+And since um, uh, ten is less than 12.
+
+12 is what it takes to do both. All of them. So since ten is less than 12, it's the it will.
+
+There's a schedule that'll work. Everybody understand that this is on the test.
+
+So you want to be able to know how to do this exact schedule ability test.
+
+So here's the different scheduling task again here you have task one um execution.
+
+And it's going to take a period of four and it's going to be high priority.
+
+Then you got P2 which is an execution time of two.
+
+And it's a period of six and it's medium priority. And then you have P3 and it's a period of 12 and it's low priority.
+
+So the first thing you want to do is get your Utilization. So you have T1 plus T2 is plus t3 t1 over.
+
+T1 t2 over tau two T3 over T3. And that gives you one over four two over six three over 12 which gets you 0.833.
+
+Now you max is the maximum.
+
+Basically is an equation that's very uh. Did we see that this equation here for you, Max.
+
+And what you're doing is you're essentially taking M, which is a number of tasks times two to the one over M minus one.
+
+So you're putting in all the tasks into the utilization equation.
+
+And that will tell you if you max if your calculation if you is between you max and one then it's always scheduled.
+
+But if you max is between if you is between you, Max and one, then it's inconclusive.
+
+It may be scheduled or it may not, but you know for certain if you is greater than one, it's not scheduled.
+
+And now you'll have to do this.
+
+You're going to have a utilization utilization bound test, and you will have a where you have to do the the scheduling and calculate it up.
+
+Both of those are on the test.
+
+So here it shows you a situation where the time the periods have changed and you see that you're going to end up in this case.
+
+You do the calculations and you're missing a deadline. Now even if you're missing a deadline, that may not be the end of the world for you.
+
+If that deadline is to blink an LED. It may be okay if you can't fix your software to get it where everything can be done in the same amount of time.
+
+It needs to lead to understand what the limitation what what the exposure is.
+
+So again you're going to want to know this exact schedule ability test and how it works and what the different the what the the.
+
+Information is. And just know that t sub I that's the task that you're interested in.
+
+And this is the timing of all the rest of the tasks on the other side of the equation.
+
+So you know understand and how to do this exact schedule ability test.
+
+Know how you know when you know, most students end up doing too much math and doing decimal points and everything else.
+
+There's no decimal points here. Anybody see a decimal point?
+
+If you do, don't put it on your test, because I can guarantee you there's no decimal points here.
+
+Everything's got to be a whole number. And it rounds up, not down.
+
+So make sure you understand that these problems like this is where students miss the most points.
+
+Yes. Given these equations. I don't know. Um, when I get to looking at the test, I'll tell you.
+
+I'm pretty sure you're given the equations. Yeah, I'm 99% sure.
+
+I just don't want to say something without looking. And then you get.
+
+I know you get the you max equations. You just. You have to know what these things here are.
+
+In other words, when's it always scheduled? When is it inconclusive and when is it not scheduled?
+
+You'll have these equations, but you have to know what they mean.
+
+And this is just showing you an example. You know, scheduling with rate monotonic scheduling and and the utilization bound test.
+
+And what this tells you is you is telling you, um.
+
+It's it's inconclusive. Uh, you Max is telling you that, uh, you need at least that it's this is inconclusive.
+
+This is what it's telling you you need. So, um, you want to be able to know that?
+
+You know, it's inconclusive here. In this case, again, we were.
+
+I was mentioning a deadline got missed when you when you do the calculations.
+
+Now we get what's called earliest deadline first.
+
+And this can guarantee schedule ability at up to 100% utilization, but you can't use the exact schedule ability test with earliest deadline first.
+
+So in this case, you sum up all possible high higher priority tasks.
+
+But priority depends on how close the deadline is.
+
+So when does it need to run? That's what you're looking at, not where or where it is now, but when.
+
+What will it be like when it needs to run? And how does the kernel keep track of the upcoming deadlines?
+
+You know, can you determine priority when inserting a task into the ready queue,
+
+you need to search through the queue to find the correct location based on the deadline.
+
+Can you can determine which task to select from the ready queue.
+
+Both are up to zero in search times and can also do binary search trees.
+
+So here's an example. The earliest deadline. First example.
+
+So you see here the the earliest deadline is thread P1.
+
+It's an execution time of one. And it's a period of four.
+
+So you do P1 initially because it's the earliest deadline.
+
+Then you do P2 and it's going to take two periods and it's a it.
+
+So it's a period of six. And so you've got two happens.
+
+And then you have three. Three is three execution times.
+
+For for a period of 12. So you've got P2 is A22 execution times.
+
+To get done P3 needs three. Now these are um It can be suspended.
+
+You just need to make sure that by that you get to the end within the time frame that's needed.
+
+And this is the earliest deadline first. So you're looking at what's the earliest deadline coming up.
+
+And so you find okay P1 has to hang up first, P2 will have to be next.
+
+And then P3 is last. So as you go you have to make sure that you've got P1 done and you've got P2 queued up to be resting.
+
+And then you finally get um, time happens to need P1 to go again even though P3 isn't ready.
+
+So you're going to miss a P3. So system performance during transient overloads um task A will always preempt task B if needed,
+
+and task B will be forced to miss its deadline to help task A meet its deadline.
+
+Just like AI bots did. Earliest deadline first.
+
+Each task has varying priorities. This priority depends on when the task deadline is, and hence when the task becomes ready to run.
+
+Its arrival time and task B may have a higher priority than A depending on arrival times.
+
+To determine whether task A or B will miss its deadline. We need to know their arrival times.
+
+I know that was quick and I will be going over some examples of that shortly.
+
+And here's our last lecture, which is preemptive scheduling. So far we've looked at using foreground and background systems.
+
+So stuff happens in the foreground and stuff happens in the background.
+
+You have an interrupt service routine which will run what's in the foreground, and you have task code that runs in the background.
+
+So basically whenever you get an interrupt, you're going to have to service the interrupt.
+
+It takes priority over whatever running. So whatever is running in main stops and the interrupt happens.
+
+Um, and you must structure the task functions to run to completion.
+
+So whatever that task is, it's got to run to completion.
+
+You can't stop it in the middle, uh, for another task, uh, and you can only yield the processor when the, when you reach the end of the task.
+
+Response time of task code is not easily controlled.
+
+In worst case, it depends on how long each other's tasks take to run.
+
+So essentially, you're going to learn how to share the processor flexibility among multiple tasks.
+
+And while not requiring reconstructing of code.
+
+The goal is to make the MCU efficient. Some.
+
+An example. We're not going to go through this that that that slowly.
+
+Is going to be pretty quick. But it's essentially an answering machine. It's got to store voices.
+
+You want to delete messages fully, not just remove entries.
+
+And you also typically will have an LCD that tells you you got a message and who it's from.
+
+So this is showing you the function and timing. You've got a delete message to show you how to delete.
+
+And then you have an unsigned for message number. What message do you need to delete.
+
+And then you have the, the um the functions.
+
+How to do with real time. Uh, I mean, a run to completion scheduler, you basically are going to, um,
+
+Delete the function that takes up to five tasks seconds to run, and you're going to halt all the tasks to let the interrupt run.
+
+So essentially, you know, software needs to keep running.
+
+So you got to break it into pieces. Um, to control the execution of a piece, you use a task per piece.
+
+The use calls to reschedule tasks and disabled tasks are needed.
+
+Uh, and, you know, right here you need about 13 different tasks.
+
+There's only 12 shown. You use a state machine to be able to go between the tasks.
+
+And that's how a real time, I mean, a run to completion scheduler works.
+
+Here's a state machine. It's showing you how to do different, uh, actions to take.
+
+So you start out with your LCD. Are you sure? Yeah.
+
+If the LCD is done. You get d bounced on your switch to make sure that they're ready.
+
+Then you'd balance the dome done and you get ready for the next task.
+
+Finally you get to the LCD is done and then you're done.
+
+You're returned. You're ready to go back to the beginning.
+
+And it's just one task that's happening, one after another. Some functions are caused trouble for us.
+
+They use slow devices like an LCD or a data flash or an EEProm.
+
+So you want to make those functions run faster. How do you do it?
+
+Um, and so you don't you want to have the processor start running the code,
+
+not have the processor start not make sure the slow function yields the processor to other tasks.
+
+Not have the processor start running that code again until the device is ready.
+
+So in other words, what you're trying to do is make sure that all the tasks when they get ready to run can run to completion.
+
+That's what you're looking for. A preemptive kernel.
+
+This is essentially saying I've got something that needs to run.
+
+I need to take what's there that's ready to run and put it on the shelf so I can put something in its place.
+
+And that became was a lot more required when things when you basically had one speed, the processor would run out and it was dirt slow.
+
+But this is showing you that you have memory and you're going to have global data in that memory area.
+
+You're going to have a heap, which is similar to global data. And then and it's just um.
+
+Best way to describe heap is it's it's just data that's there.
+
+That you put there when you when you compile your code memory, you set up the global memory to be able to use with your variables.
+
+So the heap is where you might say, I've got this information that I want to be able to store and use when I can,
+
+and that you can put that on the heap.
+
+Now, a lot of times now, you have so much memory that you can actually just use a chunk of memory you guys have to have, um, on your IoT.
+
+You got to have commands that you need to send to your IoT.
+
+The best way to do that is to put them, go in and go up in memory and just stick them in a memory location that you know where it is.
+
+And that way you can just go and retrieve that information and put it in to run for your car
+
+for it's when you're having to Navigate around the atrium and then go around the black line.
+
+So you have the global data, the heap and then the stack. You can have multiple stacks in some systems.
+
+And then your instructions. Are in the processor.
+
+The process. No. No information is visible to the other processes and nothing is shared.
+
+Thread shares address space and code with other threads.
+
+So it's kind of like a lightweight process. It's just saying I'm going to here I am, I can run here and it's just in different locations in memory.
+
+And that's typically where you've you specified something in your main or in, in, in one of your other tasks that's being run in main.
+
+Um, a while loop or a second while loop. And that that's how you get threads that you can then call up.
+
+When you're actually looking for your. You're going to have your for your black line and black line following and your IoT module.
+
+You basically will want to have commands that you can give from memory and you want.
+
+So you'll have them stuck in memory and you can pull them down. You want to make sure that you're operating off your ring buffer.
+
+And when you're operating off the ring buffer, and you and you take that,
+
+that value off the ring and put it into a process buffer, I've heard some say, why do I need three process buffers?
+
+The whole reason is the I the IoT module.
+
+When it's communicating, it'll communicate a line of text that is probably going to be sometimes less than the length that you care about,
+
+but other times it's going to go past the end of your your array size.
+
+And you want to make sure that you have your array size set as minimal as it needs to be,
+
+because you're going to need four of those arrays and you don't want to burn up too much memory.
+
+So you want to be able to have that those elements in, in your data.
+
+You've got three, Meg I think it is of memory space.
+
+And you're using probably close to one Meg of memory.
+
+And so you can use that other space to have different commands that you want to be able to execute, rather than have them in your code.
+
+So you can just go up and get that out of that location and run it.
+
+Um. Basically, the difference between a process and a thread is, is the context switch.
+
+How much time does it take to get from what you're doing now to what you want to do and,
+
+and what what information has to be placed within the area that you're going to.
+
+Is it something that already exists, or is it something that you have to actually get from memory to put in there?
+
+Um. This is just showing you how you're maintaining the state machine for multiple threads.
+
+You still have the global in the heap, but now you have two, two stacks.
+
+One is for thread A and one is for thread B. And this is when you have two things going on simultaneously and they're sharing CPU.
+
+And so you have to be able to relinquish the CPU to one task while the other one is sitting on the sidelines.
+
+And you need to have a way to be able to go from one to the other on some periodic basis.
+
+So you have this. Thread control block.
+
+Basically what you're doing is you're running one thread control block.
+
+When another one comes up that either it's it's higher priority.
+
+It needs to run. Then you're going to move out of the CPU back to the thread control block that it came from and be ready to go back.
+
+So it's essentially um, these tasks are multi instructional tasks.
+
+But there's going to be a priority. So if you're running a low priority task you want to be able to give up the CPU for the higher priority task.
+
+Now um, when it's done you come back and you run and that's all done by the, the CPU in going through these different elements.
+
+This is just showing you a little, you know, how you, you're taking you've got thread control block A, B B was running previously.
+
+You saved its context into the it's its thread registers.
+
+And then you know you're going to switch to the to the back.
+
+The CPU is now going to go and say, okay, I'm going to go and get what was running before, and I'm going to go from running,
+
+um, throw, throw thread control block B I'm now going to go back to running thread control block A.
+
+Thread states you basically have a new thread, a ready thread, a waiting thread, a running thread, and a terminating thread.
+
+Um. If you're running and a higher thread needs to run, then you go back to the ready thread and if you're a higher priority task,
+
+then you're going to run and you're going to go all the way down to running.
+
+So essentially when you're watching this, you can actually watch it on your, uh, if you've got your, uh.
+
+Motors where you can see the the the actual turning.
+
+Uh, you can then see the difference between them. Uh. I can't think of any other way.
+
+Other than, uh, I have seen people put toothpicks so they can watch the toothpick going around knowing that it's, you know, what rate it's running at.
+
+There's different ways you can actually you can put in it.
+
+You can actually add an accelerometer peripheral to your board and be able to look at it from a, from a the analog world.
+
+Uh, basically, here's the five possible states that you have in your thread states.
+
+You've got a new a ready awaiting a running and a terminated.
+
+Um, and so, uh, when something's ready to run, you want it to get in the running queue as fast as it can.
+
+If it's the highest priority task, then usually it's going to go direct to running,
+
+and whatever is running is going to have to be relegated to terminate it.
+
+And on some systems, that happens automatically for you.
+
+Oh excuse me. So, you know, basically what you have here is the structure that's going to happen inside your car.
+
+You're going to, you know, you're going to start running and you're going to be having time control what you do
+
+to when you need to send the next message to your car to make sure it's running,
+
+or whether you have to send a turn command. Just remember, your car has to have the ability on its own to stop.
+
+You can't sit there and send it a command and tell it to stop.
+
+On final demo day, You can only you can only hope and pray that when it looks at the what it's sitting on,
+
+that it recognizes that it's nefarious and he shouldn't be playing.
+
+It shouldn't be playing around with that. And it just wants to know. You know what?
+
+Where where is the processor? Yes. We're going over the exam, but we've we've 20 minutes left.
+
+Okay. That's good. We'll stop. Let me see if we got it. Do you have non preemptive kernels and preemptive kernels.
+
+We'll see how that does in the test. You've got only a thread itself can decide should it be waiting or blocked.
+
+Um. And only the scheduler can move task between ready and running.
+
+Uh. This is just showing you the structure of how it does it.
+
+And you got so you got these thread control blocks and they're going to get put on the queue and taken off the queue based on priorities.
+
+So you see what happens here. You're going to start running thread control block A and you move C back to be in the ready queue.
+
+With only a couple more slides. So we're not going to go over micro C.
+
+So we're going to turn this off so that you guys don't see it anymore.
+
+And then I'm going to go to the test and pull it up.
+
+So the first problem is a, uh, a battery problem.
+
+Um, you know, you've got that, you have that, uh, most of you got the four FETs that you needed, um, for your,
+
+the power circuit measurements so you could be able to measure the, the V batt and the and the, the battery voltage.
+
+And I think you had a couple of others that you could measure.
+
+Right. Everybody know what I'm talking about.
+
+Uh, well, there's going to be essentially a problem that uses that circuit and an, a check that value coming from your processor.
+
+So you set check that on and that's going to turn on a um, a FET.
+
+And that fed is now going to that fed is going to. That in fact is going to turn on a FET and that FET is going to.
+
+Then give the the the the voltage that you want to measure will then be connected to a um, voltage divider.
+
+Everybody understand what I mean by a voltage divider. And that voltage, that voltage divider will go to a a to D converter pin.
+
+And that's the first problem of which there are four answers that you have to do with that problem.
+
+You're going to want a hex to decimal and decimal to hex calculator.
+
+And it can't be one of those smart ones where you can, you know, put cards in and out of them.
+
+And don't ask me for one when you come into the test, because I won't have one.
+
+Everybody understand what the question is. Anybody got a question?
+
+Like a practice somewhere on the slides where you went over a problem similar to that?
+
+Yeah. You just got to go through the slides, you know. No, no you can go look on Moodle.
+
+They're all there. They're all open. Some that you haven't seen and some you have every slide that I got.
+
+So you have to pick and choose. Yes sir.
+
+Is it similar to the to the battery problem that was on exam two?
+
+I know it sounds pretty similar. Very similar. Similar.
+
+Yeah, but I mean, there's some small, um, things that you got to be gotchas that you got to be aware of.
+
+Yes. You had a question then?
+
+Uh, just like the first problem.
+
+By the way, I give you the n is equal to v n minus v rf times two to the n over v ref plus minus v ref minus plus one half.
+
+I give you that that equation and you know there are values that you have to get out of the first problem.
+
+Then I give you a second problem is you have to do a configuration of port pins.
+
+And I tell you what pins need to be where. And this is one that I mean I would say 70% of you will miss because you don't remember how they count.
+
+And it will be wrong if you don't count them correctly. Yes, sir.
+
+Will you be given like the port number? We have to remember this.
+
+You're going to be given. Um. This is a configuration, right?
+
+And it's for a port, and you're going to be given some things are defined in this port,
+
+and you're going to have to find where in this configuration does the, um, bat signal need to be.
+
+I think it is. Yeah.
+
+And it'll tell you it'll get information.
+
+But you have to dissect dissect the information and understand that, um, you need to know how things are counted and numbered in the ports.
+
+Uh, then I give you, uh, you capital.
+
+You. Your your, um, utilization bounce test.
+
+And I give you the other equation that you have to do where you have to find out which one is the one that you're interested in and why,
+
+and run through the calculations and know that it rounds up and and half of you will not do that, and you'll just keep going.
+
+And what should take about four, 4 or 5 cycles, you'll run through 27 cycles and still be going strong.
+
+You know, uh, you're given a table that has a task names, uh, there's a through some number of them,
+
+and then each one has a duration of the task and each one has a period of the task.
+
+So you're going to look at that table and there are um 123456.
+
+789. Questions from that.
+
+So you want to understand how to do the usability right utilization test that we went over just briefly there before.
+
+And I went over it before today again. And you're going to want to go look at it and understand it.
+
+And and you're looking at each other like you hadn't seen this before.
+
+But I did go over it. Yes.
+
+I went over it quickly the other day.
+
+One of the other questions you talked about just realized what the configuration of port pins with the where does the checkpoints are going to be?
+
+Do you mean like knowing what pins are? What on the interconnect of our like no no no no no okay.
+
+I give you the information you need, okay? Everything you need is here.
+
+You just got to understand what's there, and and it comes down to the difference between, um.
+
+What? How can I say this? So when you count now, you count in what units?
+
+Decimal. What? In decimal. Right. When you're counting in the processor, what units are you using?
+
+Right. So that's a good example of something I might be twisting around.
+
+And you have to figure out which one is which. For whatever reason.
+
+It's not hard. You just got to get things right.
+
+So you've got the utilization process and you go like look back at the slides again and follow through how to do it.
+
+It gives you a pretty good example of how to do it for them.
+
+Um, yes. It needs to be similar to what was on the internet.
+
+Yeah. Um. So there's questions about, you know, the utilization.
+
+Um, you know, what's the what's the priority? Uh, what, uh, what happens if you're using rate monotonic scheduling?
+
+Um, what's the value of the utilization bond bounds test?
+
+Uh, is it is it scheduler or not? Um, what's the value at convergence or.
+
+So, you know, there are just questions like that. Yes.
+
+Are all the equations for those questions there? Uh, yes.
+
+They're all there. Every one of them.
+
+Some of them are actually embedded in the question.
+
+So you don't have to go looking for it. Um, then we talk about a run to completion scheduler.
+
+Uh, and, you know, I went over that today.
+
+I know I went over it fast, but I was trying to get through so I could go over and tell you what's on the test.
+
+You just need to go back and read the lectures that I went over, which are, um.
+
+You want. You want for this test? You want to know essentially 18, 19, 20 and 21.
+
+And then anything that you might have learned before those had been tested on before.
+
+I mean, I'm telling you now, question by question, what's on?
+
+So you've got the run to completion scheduler.
+
+You're going to want to look at and know. And uh, and then I ask you some, I'll tell you some, uh, what do you call it?
+
+Uh, I'll give you a text of, of what type of operating system you have, and you have to give the name of that operating system.
+
+And there's two of those. Um, and then I'm nice.
+
+I give you a multiple choice question. Um, Concerning the watchdog timer.
+
+That question usually about again 70% miss it.
+
+Um, because they don't remember what the watchdog timer is.
+
+So go look up what a watchdog timer is if you want to get those four points.
+
+Uh, then we have a, um.
+
+Let's see. There's a there's a question basically asking about, um.
+
+The voltage. It wants to know a voltage of part of the circuit.
+
+And, and, you know, you should know that by now with working with your car, particularly when it asks where it asks for it from.
+
+Um, and then you want to know. Uh, Rs 232.
+
+By now you should know at Rs. 232 is and what the voltages range are for Rs.
+
+232 because that should come into play. And what you're dealing with with your, uh, car's communicating and that sort of thing.
+
+Um, if you don't go look up Rs 232 and find out what the ranges are.
+
+We went over this when I was showing you the the values in the chart and, you know,
+
+going swinging plus and minus versus from plus only plus signals and that sort of thing.
+
+Uh, and then I give you a, um, a word problem.
+
+Um. And.
+
+I haven't actually come up with the word problem, but usually it's a, it's a score that you have to do.
+
+And then um. You're going to have to draw an image on, on the bottom of your test.
+
+And that will then let me go back to the beginning here.
+
+Um, you're going to have to plot out the, the score, which will be, you know, a two digit number, like 23 on one team and 37 on the other team.
+
+So you have to convert those to from One type of digit to the appropriate type of digit, and then you're going to have to plot it.
+
+And there's things that you have to. There are four elements in here.
+
+You've got the data, you've got parity. You've got stop and you have start.
+
+And you have to identify those points where they are and what the values are.
+
+And I give you space to where you can work, where you can put your values out.
+
+And then below it there is space where you can draw your waveform, and there's blocks where you can put your in your top line versus your bottom line.
+
+And students. And when I get the final test, if you don't use it correctly in the elements where they need to be and you don't take advantage of it,
+
+then it's hard for me to grade it. Anything but a X.
+
+So the last problem, you lose all your points. So, Um, that's basically it.
+
+It's actually a pretty easy test. Yes, sir.
+
+Where it starts and stops in memory or. No? It's like you put your oscilloscope.
+
+You got your your what do you call it? Your the 82, right?
+
+When you put an 82 on it, you get a waveform. Right. How do you know whether that waveform is right.
+
+Wrong or indifferent. If there's no way for it, you know it's probably not right.
+
+Right. But, you know, if you're looking at a signal or a waveform on your on your car while it's communicating to the IoT,
+
+you know, you want to be able to know, is it doing it right? How do you know?
+
+How do you measure? How do you verify? I mean, I've got some of you currently that aren't communicating with your IoT.
+
+Chances are it's either a soldering error and you haven't soldered well enough, or you don't understand.
+
+Hours 232. Yes, ma'am. The last problem.
+
+The last problem is four points. Most all problems are, um, four points.
+
+Except, uh, the last problem. There's four parts, but they.
+
+Each part of that is one point each. Uh, and then, uh.
+
+Question five. Yeah. Question five.
+
+Uh, it basically has uh, one, two, three, four elements that you have to put in it, of which one element is kind of two parts.
+
+And each of those elements is two points each.
+
+And that's the test. And any other questions. We got a few minutes.
+
+I would stick around because somebody may ask a question you want them to hear. Yes.
+
+How many questions are there? There are 24 questions of which one question, like I said.
+
+Um, one question is, uh, eight points.
+
+Which one of the which question?
+
+Which questions are the big one? That's question number five.
+
+Yeah, exactly. Give the question in a particular order that I would count.
+
+So if that one's a Portland utilization. Question five is the one that is, you know, where you have to identify where things go.
+
+And that's where you put them in the chart. You know, I give you I give you a um, Like port one definition, but it's not complete.
+
+You got to complete it, and then you go put the answers into that, that chart.
+
+And they're each one of those is two points each.
+
+And so you want to make sure you get it right. Any other questions.
+
+Yes. So since this is our last normal lecture, um,
+
+if we if we were part of a group that showed up to all our classes, when do we see those five bonus points?
+
+So understand Moodle won't let me have a number over 100, so I can't add it to the test.
+
+It's separate. There's a test and a and a bonus.
+
+Now not all the bonuses are in because I'm still catching up on grading.
+
+So the old eventually get in there and then, you know, they'll get added in and you'll see it.
+
+And if by some chance, uh, you know, when the grades come out and you come and see your grade and there's a mistake, then I fix it.
+
+Now, you know, understand that I don't just take your word for it.
+
+I'll go look up and say, yeah, you're right or no, you're not.
+
+Um, so, you know, right now I get a steady stream of students from the time I get here until the time I go home.
+
+And I can tell you right now, my wife is sitting in my office looking at her watch, saying, okay, class is over.
+
+He's coming here and we'll leave. We should be out of here by 550.
+
+So, and I can tell you, I probably won't be there by 550.
+
+I don't want my wife to be mad. Do you want my wife to be mad?
+
+You know why. She's the one that grades your tests. Challenge.
+
+Is there any other questions? Yes. I think you mentioned something about your possibility.
+
+I wanted to ask them, but I don't think.
+
+I don't think we have anything. I don't think there's bonus points for this exam.
+
+I think it's only exam one and exam two. There would also be something about this place for test three based on attendance.
+
+Yeah, attendance. But I haven't taken attendance.
+
+I can only take I can, you know, because I mean you can take this now anyway.
+
+Basically this is the last final.
+
+I think you'll be okay. All right.
+
