@@ -10,3 +10,8 @@
 **What I learned:** Python resolves a relative path from its working directory. A filename can be ambiguous on its own, and a short excerpt can give the model enough evidence to classify it.
 
 **Next session:** Install the Ollama Python client in `.venv`, send the existing prompt to the local model, and check that `scan_042.txt` prints Receipts and `notes.txt` prints Review. The Python-to-Ollama connection is pending.
+
+
+## December 16, 2026
+
+**What I learned:** LLM's can be very limited due to 

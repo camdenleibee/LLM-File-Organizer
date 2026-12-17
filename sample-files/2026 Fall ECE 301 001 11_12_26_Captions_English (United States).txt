@@ -1,0 +1,1451 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+Yeah. Yeah. I was just.
+
+Yeah. All right.
+
+Let's get started. Um, so you may have seen that Matlab before was posted.
+
+And according to the calendar, I believe not this weekend, but the following weekend.
+
+We have a homework quiz that relates to the topics we started in on last Thursday.
+
+Of course, we had an exam Tuesday. How are y'all holding up after the test?
+
+How do you think the exam went? Come on.
+
+Honest. Be honest. Miserable.
+
+What what what were things that you thought were pain points? The convolution.
+
+Oh, okay. The integrals. Are you talking about, like, the convolution integrals of the Fourier integrals for your intervals?
+
+Okay. Okay. Other pain points. What about the last question?
+
+Was the last question kind of like, yeah, we got this. Yeah. Last question.
+
+Okay. Okay. That's good. Yeah. All right.
+
+All right. No I appreciate the feedback because, you know, we'll see kind of again what the outcome of, of the grades are.
+
+And we have revisit questions. So accordingly we can kind of reinforce those things and go over them.
+
+Um in class once I get a little bit more information back on your actual scores.
+
+So if we please couldn't talk. I don't want to compete with like one, two, three conversations.
+
+Hello. Could you please not talk?
+
+I really don't I really don't want to compete with conversations.
+
+If it's very important, you're welcome to just take it outside and then come back like I don't mind.
+
+I know emergency things happen sometimes, but. All right.
+
+So in any case, hopefully we'll get your scores back quickly enough so that we can have some guidance on what the revisit questions will look like,
+
+and review the materials as needed. In terms of the pain points, some of the things that about integrals, this is going to come up again.
+
+Obviously in the DFT versions of it, we kind of started introducing the four, starting with the discrete time four year series on Thursday,
+
+and the definitions with some examples of doing the integrals for the discrete time Fourier transforms.
+
+A lot of those concepts of course, transfer over,
+
+the only difference really being just in kind of like the actual details of the expressions that we're looking at.
+
+Um, what I have listed here is again the properties.
+
+You'll notice that across all the Fourier series and Fourier transforms, there are some common themes in terms of the properties.
+
+So I've just kind of listed them here. Although again if you go into the professor's notebook, I do have complete proofs for all of these.
+
+If you're interested in looking at more specifically how we derive them from the definitions of the DFT.
+
+So the first key point is the Fourier transform of a periodic signal.
+
+We saw that in continuous time before.
+
+Your transform of a periodic signal is a series of impulses that are scaled with the Fourier series coefficients.
+
+That same principle holds true for the discrete time Fourier transform.
+
+We end up getting a sequence of samples that are scaled with AK over here,
+
+which is just the discrete time Fourier series coefficients, as you would calculate for the Fourier series.
+
+So I think there was one question on the test which asked you what the Fourier transform was of a periodic signal.
+
+In the previous part you calculated the Fourier series coefficients. It was not a trick question.
+
+It was literally just write down the continuous time version of this equation and you were done.
+
+So but I just want. So some things are not difficult answers but I want but it requires realization.
+
+Right. And so don't let those things kind of throw you off. Okay.
+
+Other properties that again, we've seen kind of throughout all of the four year series.
+
+And for your transform expressions are obviously we're dealing here with linearity because we're dealing with linear systems.
+
+The time shifting property results in the DFT being scaled by a complex exponential, where the exponent has a linear term according to the time shift.
+
+If we shift in frequency, then by the duality principle, we end up getting this time of scaling in the time domain with a complex exponential.
+
+That again, is related to the amount of frequency that we're shifting.
+
+If we take the conjugate of the signal, then we flip the signal in frequency and take the conjugate of the transform.
+
+So again these are pretty much, um directly translating between continuous and discrete time.
+
+Of course the conjugation property has some implications. We had derived these I believe for the continuous time case.
+
+The discrete time case holds true as well, so you can show that the real part of a DFT is an even function.
+
+The odd part is an imaginary has an imaginary component to it.
+
+Those kind of come in handy again. Time reversal. If you flip it in time, you flip it in frequency.
+
+And I'm going to correct this in the notes. I just notice I use the lowercase.
+
+I try to be consistent in discrete time using the capital omega.
+
+Again next week we're going to talk about mixed continuous time discrete time systems.
+
+Then it's going to be a lot more important that we use different variable names for the continuous time and discrete time frequency.
+
+But for now oh, I did this again.
+
+So these should all be capital omegas because we're dealing with um, the discrete time case here.
+
+So I'll go into the notes and correct this. All right.
+
+So again we have time reversal differentiation and frequency.
+
+So this is again one of the properties that I hope you used on the exam for the
+
+continuous time case where you had like a ramp function in one of the problems,
+
+and then you would need to use the differentiation and frequency property to find what the Fourier transform of that is.
+
+Again, similar relationship. Here only we're multiplying with the discrete time variable n passable.
+
+Again general concept. You can calculate the average power by looking at the sum of the time domain sum of the squares of the time domain signals,
+
+or you can take the magnitude square and the frequency domain convolution property.
+
+We're going to use this when we look at differential equations again. But remember what the meaning of convolution is.
+
+This is not just a property right? This has um this is deep philosophy of signals.
+
+Okay, bad joke, but it's not just a mathematical operation.
+
+That's what I'm trying to say as engineers are not concerned with just the mathematics, but the meaning behind the mathematics.
+
+When you see a convolution like this. H of n only has meaning as an impulse response when you're dealing with a linear time invariant system.
+
+So x is your input to the system. H is your impulse response that tells you your output.
+
+And what this property is telling you is that you can calculate the Fourier transform of the
+
+output by taking the product of the Fourier transform of the input and the impulse response.
+
+Um, so these these kind of, as you can see, translate across everything,
+
+but there are some unique properties in the discrete time Fourier transform case.
+
+And one of the most significant properties that we can see kind of reverberate throughout everything
+
+that we do in discrete time is the fact that the discrete time frequency itself is periodic,
+
+with two pi as a result of this periodicity property, when we plot the DFT,
+
+you would actually have cookie cutter of whatever the spectrum is between 0 or 2 pi or minus pi and pi that repeats itself every two pi.
+
+We typically don't draw it outside of an interval of minus pi to pi or 0 to 2 pi, but that doesn't mean that those replicas don't exist.
+
+Okay, so it's kind of implicit, even if it's not explicitly drawn.
+
+You should always know in the back of your mind that that frequency is periodic with two pi.
+
+And just kind of like an example to visualize this is if we look at what the discrete time Fourier spectrum is of a discrete time cosine,
+
+we know from Euler's formula that we can break down the cosine into the sum of two complex exponentials.
+
+You have a positive angle plus an e to the negative angle.
+
+And um, what this results in when we then take the DFT is we end up getting an impulse function for each one of those complex exponentials.
+
+So remember that the Fourier transform of one was a delta function.
+
+In continuous time, we can prove that for discrete time as well.
+
+If you like, we can step through the substitution. The complex exponent of e to the j two pi n divided by five.
+
+If you take advantage of the time shifting property will take that Fourier transform of one.
+
+You map it to the time domain signal of the impulse, and then you say, okay, now I'm shifting.
+
+Then the impulse to whatever the value of the frequency is.
+
+So then it becomes delta of omega at plus two pi divided by five and minus two pi divided by five.
+
+So if you look at this plot, this is between minus pi and pi.
+
+This is one two pi interval of frequency. Yes.
+
+You can draw these replicas. In fact they're going to be another one here. So every two pi you're going to get a pair of these delta functions.
+
+But again it's very common that we wouldn't draw these two. We would only draw the two in the middle.
+
+But here I'm just trying to show you explicitly the periodicity of the four year spectrum.
+
+So you keep that in mind.
+
+Okay, so we saw before, again, if you think of the continuous time case, we looked at derivative property and integration property.
+
+The analog of these operations in discrete time are the first difference and the running sum.
+
+So I want to spend a little bit of time actually looking through how we actually obtain and derive these properties,
+
+both as practice of calculating the DFT. And to get a little bit more insight into how these properties work.
+
+So I think the first difference is a little bit the more straightforward option, right?
+
+If I go and I apply the time shifting property to the expression that we have here,
+
+we know that x of n x of n here maps to e to the j omega kind of by definition.
+
+So if we apply the time shifting property here you get E to the minus J omega and again it's E to the J Omega and not.
+
+So you have that minus one that shows up there. And this multiplies with the spectrum of E to the j omega.
+
+And then if you take the common parentheses you get the expression on the right.
+
+So this is pretty straightforward in that we just apply the time shifting property.
+
+And it comes through the running sum.
+
+If we actually look at the result for the running sum it's a little bit more involved.
+
+Let's first take a look at what the solution is and then see how we might go about showing this.
+
+Because there's going to be a few tricks and some other transforms that I want
+
+to show you how we obtain them in the process of verifying this property.
+
+So the running sum is defined as the sum of all the values from negative infinity up until the current time that we're evaluating it.
+
+So in continuous time we had the integral from minus infinity to t.
+
+Now we have the integral from minus infinity to n. If we look at the expression we can see there's two terms which show up.
+
+One is the x of j of x of e to the j omega divided by one minus e to the minus j omega.
+
+If you remember, in continuous time we had just like a one divided by appear, then oh, why do we have like a one minus right.
+
+So I think that's one reason why I want to show you how the calculation works out.
+
+And then you get this second term here which is in term of impulse functions.
+
+And remember again in continuous time we had a pi times delta of omega.
+
+Now again we have a pi times a delta of omega term.
+
+But you see it's like a summation. Why do we have a summation there.
+
+Well remember that again these things are periodic with two pi.
+
+So that notation is simply to just kind of replicate that spectrum for us every two pi.
+
+Let's first start from the basics though.
+
+How would we go through and apply the definition of the DFT to show what the Fourier transform of the running summits.
+
+First, I want you to observe that we can actually express the running sum equation as a convolution.
+
+This is actually the key step in this to try to simplify our life.
+
+Right. So if we look at y of n and we just define it as x of n convolved with u of n,
+
+let's literally just look at what the definition of that convolution is.
+
+So if you look at the top line under the blue blocks we have the sum from n equals minus infinity to infinity.
+
+Our signal is then x of m and we flip and shift the other signals.
+
+So we get. So we get u flipped makes it u of minus m.
+
+And then we shift it to n. So m is your double dummy summation variable.
+
+That is just the definition of the convolution theorem, right?
+
+But we know that the step function only has a non-zero value right when you of its argument is greater than um greater than n.
+
+So in this case, like all of the values for which m is greater than n are going to be zero.
+
+And that means that we can convert our upper limit instead of going all the way up to infinity.
+
+Our upper limit is actually capped at n, because anything beyond that is zero.
+
+And what's left is exactly the expression for the running sum.
+
+If you if you then apply that constraint. So it's just really just a direct substitution of the convolution.
+
+And then recognizing that some of these values are zero and adjusting the top limit accordingly.
+
+So now that we know that we're really trying to calculate a convolution, we can take advantage of the convolution property.
+
+Right. We said that if we convolve two signals in the time domain that this is the convolution of their Fourier transforms.
+
+Continuous or discrete, doesn't matter. So why have if j omega if we go here?
+
+Why have e to the j omega is equal to x of e to the j omega.
+
+Times what the Fourier transform is of the step function.
+
+And I've listed here in the next line. What the result is.
+
+But I do want to go through the process of thinking about this, rather than just asking you to take that formula at face value.
+
+So I'm going to kind of scroll down below here and I want to talk about again this Fourier transform.
+
+How do we find the Fourier transform of u of n.
+
+So the thing that I want to point out here is that I can actually write u of n as being equal to one half plus the signum function.
+
+I don't know if you remember the signum function that we had defined in the beginning of the semester.
+
+It's really just the step function,
+
+but shifted down so that you have the relationship that signum of n is equal to one half for n greater than or equal to zero,
+
+and minus one half for n less than zero.
+
+Now you might ask, why would I be interested in doing something like this?
+
+The main reason is because if you look at the step function, it has a discontinuity at n equals zero.
+
+And fundamentally it is the presence of this discontinuity which introduces the delta function in the transform.
+
+And I want to break it apart into two pieces where essentially I'm stripping away the effect of the delta function and the signum function.
+
+If you look at it, its average value is zero. Again, think about in Fourier series.
+
+For example, when do we get a four year series coefficient a0, which is non-zero?
+
+We get that non-zero coefficient when the average value has some DC shift to it.
+
+Okay. So I want to kind of again split it into a DC component as a result of this rationale.
+
+Plus a component that has zero average value and this signum function has zero average value.
+
+Okay. So now we can apply superposition and linearity and break down the problem into
+
+the task of first finding what the Fourier transform is of the constant one half,
+
+and then finding what the Fourier transform is of the signum function.
+
+So let's start. And I want to just look at initially the DFT.
+
+So I'm going to go the other way I want to verify what the DFT is of one.
+
+And so the claim is again if you go into your tables that the DFT is this sum from k equals minus infinity to infinity of delta functions.
+
+So we can first of all verify that this DFT holds true by going the other way.
+
+It's a little bit easier rather than trying to actually go through the integral,
+
+but to start with the transform and then verify what the time domain function is.
+
+So by the definition of the inverse DFT, I can write that this is one over two pi.
+
+The integral from minus pi to pi of the sum from k equals minus infinity to
+
+infinity of two pi delta of omega minus two pi k e to the j omega n d omega.
+
+So again this is your inverse DFT equation here substituted with what the claimed solution is.
+
+The next thing to realize is that this integral is over only one period of the function,
+
+because it is over only one period of the function, even though my expression has listed mathematically all of the replicas every two pi.
+
+I'm only catching one of those impulses.
+
+The remainder of the impulses fall outside of the integration limit, and therefore I don't really need to worry about them.
+
+These two pi terms cancel out because they're just scalars,
+
+and I'm therefore left with the integral from minus pi to pi of just a delta of omega times e to the j omega n d omega.
+
+Now I can simplify this one step further by taking advantage of the sampling property.
+
+What I mean by that is that the delta function is zero for all values, except when omega is equal to zero.
+
+So if I substitute omega equals to zero into the complex exponential with multiplies it,
+
+I will get just the value of one, because e to the zero is one.
+
+So this means that this integral here can be simplified into just this.
+
+And then, of course, we know that the area of an impulse function is equal to one.
+
+And we've now therefore verified that we get the constant that we wanted to to kind of start out with.
+
+So if I have a signal that's just a half. By linearity, the Fourier transform of one half is going to be just the Fourier transform of one scaled.
+
+So I have this. And again these two's cancel out and you're left with just the Pi in front.
+
+So this this is that part of it. Any questions about how we kind of just verified this and did this part.
+
+Yes. Is it supposed to be pi for the inner integral?
+
+It would be pi and pi or is it supposed to be? Fine. Fine. Thank you.
+
+Yes, it should be. Minus pie. Yes, thank you for that.
+
+All right, so now that we have the first one, let's look at what happens when we're dealing with this signum function.
+
+So what I want to do is try to find a way that I can take advantage of the time shifting property to solve this,
+
+kind of, like take advantage of the first difference that we just calculated.
+
+Because if you remember when we had just the regular unit step function,
+
+if I took the first difference of the step function, I got the delta function.
+
+And because doing a DC shift does not change the difference signal.
+
+If I take the first difference of this signum function, the DC factors cancel out.
+
+You're only shifted off by one. The difference between those two samples is still going to be one.
+
+This first difference of the signum is still going to be Delta event.
+
+So if I take the Fourier transform now of this equation, I will get s of e to the j omega.
+
+Or let me um, I don't want it just to get confused with the step function.
+
+So let me just call this SN to continue the same nomenclature I started minus e to the minus j omega times before your transform.
+
+And then we know that this is equal to one. So now you can see why in the expression we get that one minus e to the minus j omega term.
+
+Right. Because if I solve for the Fourier transform I get that initial term.
+
+And it differs from doing the divide by j omega because in continuous time the derivative property was just j omega times the Fourier transform.
+
+In discrete time. We don't have derivative. We have first difference.
+
+So it's a direct result of that first difference property that we get this expression of one minus e to the minus j omega.
+
+Once we have these two terms, we can then combine them to be able to write that the overall transformer transform
+
+of the unit step function in discrete time is one minus e to the minus j omega.
+
+Plus we only have now pi which remains in the middle here.
+
+And then you have these delta functions here.
+
+And that's what we kind of intended to show. So does anyone have any questions on how we kind of showed this.
+
+Okay. In that case let's kind of go back to where we were. We've just verified this line here.
+
+And what we can then do is take our result for the DFT of the unit step function and plug it into the result of the multiplication property,
+
+so that y of e to the j omega is just x of e to the j omega times the result that we just found.
+
+And if we multiply these through, of course we can separately form them.
+
+So now you get x divided by that one minus e to the minus j omega.
+
+And then we can just rewrite this. But note that again here the sampling property applies.
+
+I can take this x to Jamaica. If you want. You can put it into the summation when you multiply these terms.
+
+The only term that's going to stay is the value that is again sampled when the delta function is nonzero.
+
+So again, if we look at the value for just one of them,
+
+we don't have to think about what the value is every two pi because it's going to have the same magnitude.
+
+It's just going to replicate at delta where omega is equal to zero.
+
+The only value here that I care about is x of e to the J zero right now.
+
+And that's why we can then keep this as a true constant value here.
+
+And this then kind of concludes our expression for how we find what the running sum is.
+
+So this entire expression is what the Fourier transform of the running sun would be.
+
+It's a lot longer than what we had before, but you can see now where it comes from.
+
+Does anyone have a question about how we kind of use the properties as well as the DFT equations to calculate this?
+
+Okay. So the other property that has some unique qualities is the multiplication property.
+
+And we kind of talked about this a little bit with the four year series. And I had mentioned um periodic convolution for the four year series.
+
+But I really want to kind of delve into it a little bit more with the DFT,
+
+because it's more relevant to us to think about this property in the context of the DFT.
+
+So on face value, this looks to be very similar or the same as the property that we have in continuous time.
+
+If you multiply two signals together, therefore your transforms get convolved when you're trying to find the Fourier transform.
+
+We still have the one over two scaling factor in fact.
+
+But what makes things different in discrete time is the fact that the DFT itself is periodic with two pi.
+
+So I can't just convolve the two functions together and grow the extent in the frequency domain.
+
+So you might remember when we first did convolution and we were looking at what the length of the convolution was.
+
+The length of the overall convolution was the sum of the two lengths. Right.
+
+Because you start with one signal, you go all the way through it, and then you tack all the way on so the signal gets longer.
+
+The convolution is going to be longer in length than the DFT, but if you're bound to be within this interval of just two pi, then what do you do?
+
+And the answer is that it wraps around. And so I kind of just actually in this part I want to just work through an example.
+
+So this can kind of come to life for you a little bit with a, with a tangible example.
+
+So I want to give you two signals. Let's look at x1 of n which is defined as the sine of three pi n divided by four divided by pi n.
+
+And I also want to look at x2, which is equal to sine of pi n divided by two divided by pi n.
+
+So these are two discrete time sinc functions. And if you remember from continuous time sinc functions map back to a box.
+
+The same holds true in discrete time.
+
+And the actual transform pair that we would be concerned with here is that if you had sine of w times n divided by pi n,
+
+that this maps to something which looks like this.
+
+Uh, let's call this, um, let me give this a name. Let's call this, um, I don't know why of n y of, for lack of a better label.
+
+So this is now going to look like this. And this is going to go between minus w and w.
+
+Okay. So we can actually, uh, go through and double check this expression if we want to.
+
+Um, but I think I'm just going to leave that for the notebook.
+
+And let's go on and look at how we might use this transform pair in this context, because I want to focus on the convolution.
+
+So if we look at our two expressions they only differ in terms of the frequency in the numerator.
+
+That's going to change what the value of W is. So if we look at what the transform then is of.
+
+X1 of e to the j omega, as well as x2 of e to the j omega, we are going to see that there are both boxes,
+
+but they're going to have different extents due to the differences of their frequencies.
+
+So X1 is going to go between three pi over four and minus three pi over four.
+
+And x2 is going to go between pi over two and minus pi over two.
+
+Our task is to actually now find the convolution, the periodic convolution of these two signals.
+
+In principle, we do the same thing right. We're going to take one of the boxes.
+
+We're going to flip it around the vertical axis and then shift to the value that we want to evaluate it.
+
+And then as we shift through, we're going to keep summing and integrating and all that good stuff.
+
+First question is this a continuous signal or a discrete signal?
+
+Like when you look at this convolution, do you think discrete time convolution or continuous time convolution?
+
+Yes. This is a very critical point. Thank you. I'm glad you all picked up on that, because sometimes when we're dealing with discrete time signals,
+
+when we get to things like this student gets confused and they're like,
+
+well, how come we don't have like samples for the Fourier transform or we're doing convolution in frequency?
+
+Why are we not using like the discrete time convolution formulas?
+
+And so it's critical to realize that even though this is a discrete time signal in frequency, we're dealing with a continuous spectrum.
+
+So yes, we're going to be dealing with this just how we dealt with the continuous time convolution.
+
+And we're going to look at overlap regions. And we're going to be calculating integrals.
+
+So remember in continuous time normally we'd go all the way back to minus infinity when we do calculation right.
+
+Minus infinity all the way to plus infinity when we're doing the convolution in time.
+
+But when we're doing the periodic convolution in frequency again the frequency is only uniquely defined over a two pi interval.
+
+So we don't go all the way back to minus infinity. Omega equals minus infinity.
+
+We only go to minus pi. And our uppermost extent is going to be pi.
+
+So we sweep. We slide it through an interval of two pi when we're doing this not the entire spectrum of frequency.
+
+So if we look at what happens, for example at omega equals to pi or part of minus pi, look at what the signals look like.
+
+What I want to do is I want to keep x1 fixed. So I'm going to kind of redraw that here.
+
+Uh, so this is three pi over four.
+
+Minus three. Pi over four. And on top of this, I want to sketch what it looks like when we shift x2.
+
+We flip it, we get the same thing, right? Because it's symmetric. If we then shift it back, we get by pi.
+
+Where does that take us? That means this leading edge. Here, pi over two is now going to become minus pi over two.
+
+And this here. Is minus pi over two.
+
+So I'm going to get something that has a total extent of pi, which means that this is going to go all the way to minus three pi divided by two.
+
+And I'm going to get this overlap. But again remember that we're now cyclic with two pi.
+
+What I drew when I drew those spectrums above I was only drawing the principal period.
+
+There are replicas of that spectrum which come every two pi.
+
+So when I shift this to the left, I now must also consider where does the replica of this land when it's shifted.
+
+So if I start at minus three pi divided by two and I add two pi to this shifted spectrum,
+
+I'm going to get something which does overlap on this right hand side.
+
+So let me add two pi to that. I'm going to get something that starts at pi divided by two and goes all the way up to three pi divided by two.
+
+Pardon me if these are not exactly symmetric like I just noticed my minus pi over two looks a little bit farther away than my pi over two.
+
+Please forgive. Um, numerically, just focus on the values.
+
+Okay, so the point is, is that you can see the impact of the periodicity.
+
+You can see the impact of the fact that we're only concerned with an interval from minus pi to pi.
+
+And now when I think about, for example, what is the value of this convolution at omega equals to pi.
+
+And again I just realized um force of habit.
+
+This is discrete time. Let me keep consistent with my own notation.
+
+Okay. I need to do what I need to take the product of the functions and find the area of the product.
+
+So my overlapping region here is this.
+
+These these sections here are where you have the overlap. And so if I now write what the this evaluates to what I'm getting is that y of e
+
+to the j minus pi because this is of particular value is going to be equal to.
+
+Again, if you look at each one of these triangles you have pi divided by two minus three pi over four.
+
+They have a width of pi over four. They have a height of one and both of them have the same width and height.
+
+So I can then take that and multiply by two to find what the total area of the product is.
+
+And if we do this, then we find that we have um.
+
+Oh. One more thing. Of course, I have to divide all of this by one divided by two pi because of this scaling factor here.
+
+Don't forget it. Like I was just about to forget. So you have that scaling factor from the function itself.
+
+And now if you look at this, I think you will get one fourth as the value at this particular time.
+
+Does anyone understand how I just did calculate this particular value. Right.
+
+So now if you think about what happens as we continue shifting, we're going to see that, uh,
+
+you're going to get um, since it's the product of two constants, The integral is always going to be a line,
+
+and one trick for calculating this is, rather than thinking about the actual integrals themselves,
+
+is to just calculate the key points and connect the dots, because you know that the that the convolution is going to be linear.
+
+So I've already looked at minus pi. Where would there be another key point?
+
+Well, if I kept pushing this spectrum until for example, this second overlap region became zero,
+
+I would now have a change in how the function is being summed.
+
+So let me now sketch what looks what it looks like at omega equals minus three pi over four,
+
+which gives us that case where now there is only one overlap.
+
+So let's redraw x1 minus three pi over four to pi over four.
+
+I'm now going to push it until I get to the point where this second box is here.
+
+Right. So this is now going to be seven pi over four. And if I look at what happens to this leftmost box again just subtract two pi.
+
+You'll get this part as being minus pi over four. And this will go until minus five pi over four.
+
+And that's horrible light writing. Let me try again. Minus five pi over four.
+
+So now the only overlap that I have is this area here.
+
+So if I'm going to calculate then what the value is I'm going to y of e to the minus j minus three pi over four.
+
+In this case the product is going to be one times one times the width of the base.
+
+So you're going to get pi divided by two.
+
+And then I have to scale this by the one divided by two Pie in the formula itself.
+
+And this again gives me one fourth.
+
+So you can see that even though I have these two different key points, because as I'm adding area on the left, I'm losing area on the right.
+
+The value actually doesn't change when I advance it from minus pi to minus three pi over four.
+
+So we can actually start maybe down here slowly kind of building up what this spectrum looks like Y of E to the J Omega.
+
+Let's start with minus pi. And I'm going to put four tick marks here for from pi.
+
+So I started at one quarter and I went from minus pi to minus three.
+
+Pi over four. So what I've shown is this part here.
+
+This is what we've shown so far in terms of building up the spectrum.
+
+So if I keep pushing. Notice that I'm just going to keep linearly increasing the area now.
+
+Because as I keep pushing I'm not going to have any other region which is overlapping as of yet.
+
+The area is going to linearly increase as I keep going. And it's going to keep increasing until this red box is entirely overlapped by the blue box.
+
+So I can draw the case where now omega equals minus pi over four.
+
+And if you look at what happens again this is three pi over four minus three pi over four.
+
+My box now is going to be entirely encapsulated in this. And this is going to come up out of that.
+
+Here is going to be pi over four. And this is now your area of maximum overlap.
+
+And we can calculate what that area is.
+
+So y of e to the j minus pi over four is going to be equal to what one times one.
+
+Because that's the value of the product of the two functions times the base here.
+
+Right. Which is just going to be pi over four minus negative three pi over four.
+
+So that's going to give us pi times that scaling factor one over two pi from the convolution formula or the multiplication property formula.
+
+So this now gives us a value of one half.
+
+So now we know that if we keep shifting until we get to minus pi over four, that this is now going to go up to one half, which is the point here.
+
+And remember, we know that if you take a constant and integrate it, it's a line without going through the calculus.
+
+You can just connect the dots because you found these key points.
+
+If we keep pushing. This red box is going to remain continually overlapping.
+
+So the value of this convolution is not going to change because the area of the product will remain the same.
+
+How long is it going to continue doing that? I'm going to have to go from Pi over four all the way to three pi over four.
+
+So that's like an increment of what pi over two if for so for an extent of pi over two,
+
+this value is not going to change because there's complete overlap of the boxes.
+
+So I can keep extending this. And if I keep pushing it beyond this point here now I'm going to start linearly decreasing.
+
+But remember on the tail end of this red box there's another copy here.
+
+So kind of in a symmetric fashion to what we did above.
+
+At some point, the red box that the second red box that's trailing it is going to start overlapping.
+
+And you're going to get a constant value again. And it's exactly symmetric to the process that we did before.
+
+So this is going to finish out to be something like this.
+
+And this would be the periodic convolution. Now. Remember that this spectrum is also periodic in two pi.
+
+So I'm going to draw these lines and give you these arrows here.
+
+Because this kind of trapezoid that we found trapezoid with wings whatever.
+
+That's also going to get cookie cutter replicated. So I haven't drawn it.
+
+But like beyond this minus Pi it's going to continue staying flat for another Pi over four before ramping up again.
+
+So this does repeat because as I said, the DFT is periodic.
+
+But this is essentially what we're doing with periodic convolution.
+
+As you can see, we're folding it, we're overlapping it. We're enforcing the periodicity constraints.
+
+Um, and anyway, so that that gives you an idea of how this differs from traditional convolution.
+
+Yes. I'm confused on why this isn't all a bunch of Stem plots, because I thought it was discrete time.
+
+Yes. So this is the great question. This axis here is not time though.
+
+We're looking at frequency. Uh, yes. Okay.
+
+Yes. That's the key thing to realize here. So even though I have a discrete time signal, it's discrete time.
+
+Fourier transform is a continuous function of frequency, which means that we do the operations exactly as we would do the continuous time signal.
+
+Because if you think about it really all the math we learned, it doesn't matter that the variable is time.
+
+It's really continuous anything. It could be a spatial variable.
+
+It could be speed. It could be any other engineering variable.
+
+You're accounting. If it's continuous variable, you would use all those key principles that we did.
+
+And if it's not if it's something that's discrete then we would use the discrete principles.
+
+Yeah. Does that make sense to everyone. Yeah.
+
+Because that really is like the key point of all this, I think to kind of keep in mind when we're looking at the spectrums.
+
+Great. Okay. So we can work through some more examples that have to do with properties.
+
+Um, let's do one that kind of involves multiple properties that maybe we haven't really considered before or we've stated them.
+
+But you know, I want to give you an example where we actually use them. So let me draw for you.
+
+X of E to the J Omegas magnitude as one plot.
+
+And I'm going to draw for you angle of x of E to the J omega.
+
+So I think probably in other classes you've seen body plots I hope.
+
+But in the context of lip gloss, those same concepts translate here.
+
+So we can do both plots of the Fourier transform. Again you're calculating the magnitude of the transform plotting it as a function of frequency.
+
+Calculating the angle of the transform. Again plotting it as a function of frequency.
+
+And it's what allows us to actually visualize it.
+
+Because of course in general the DFT is going to be a complex valued function.
+
+So it's actually a continuous function of frequency that's complex value.
+
+And so we use this representation to be able to visualize it.
+
+And let's define what it looks like over an interval of minus pi to pi.
+
+So in this case of course, this is a textbook problem, so real life doesn't look nearly as neat as this, but that's okay.
+
+Um, this is going to have a constant value between minus pi over two and pi over two.
+
+This value is two. And then it's going to jump up to a value of three.
+
+And then it's going to come down to zero.
+
+And I know there's something seriously wrong with me when every time I looked at this example I think of Batman.
+
+I don't know, like I have either too many children or like sci fi too much or it's too close to Halloween, I don't know.
+
+But in any case, this is our function.
+
+And if we look at what happens over angle, it's just going to be a linear phase function like this that passes through the origin.
+
+And this has a slope of two.
+
+So I'm going to tell you uh, so based on this information that I've given you here about the signal,
+
+I want you to answer some questions about its properties. So the first question I have for you is x of n periodic.
+
+So I'm going to give you 30s to think about it. And then maybe we do a vote or something like that.
+
+All right. Anybody want to let. Maybe we just do have a how many people think it's periodic?
+
+How many people think it's not periodic? Okay.
+
+Why do you think it's not periodic too well, I see slow and usually like an early example, we had like sliding boxes that maps too long.
+
+Just. Just. Right. I feel like it was more periodic, if you like.
+
+It was impulse like. Yes. So let's go.
+
+Let's open up what you commented about impulses a little bit. Why do we get impulses right.
+
+If it's periodic, we can calculate not just its Fourier transform, which is what I've shown you here.
+
+We can calculate it for your series. And remember, what's the main property of Fourier series for your series is only defined for periodic signals.
+
+So if you think about what that means on the spectrum, if you have a signal that's periodic and you're looking at frequency,
+
+it means that you have a fundamental frequency and you have harmonics of that frequency, but you do not have any other frequencies.
+
+So. Because of that argumentation and this is like now philosophical, not mathematical.
+
+But if this was let's say this would have to be omega zero two, omega zero, right.
+
+This would have to be like your a2, a1, a0 a minus one.
+
+Now notice I did not draw this as a stem plot. I drew this with impulse functions because we are calculating the Fourier transform.
+
+This axis is a continuous function of frequency, but because it's periodic,
+
+we know we can represent it as a finite sum of sinusoids that are harmonically related,
+
+which means that we only get non-zero values at the harmonics and fundamental.
+
+We find what that weighting factor is using the Fourier series.
+
+And we put an impulse function there. And it's with a with an arrow.
+
+Because again to the point of like what some of the students were asking, right.
+
+This is a continuous frequency function, which means we have to use a continuous frequency representation of that value.
+
+And this is how before your transform primarily differs from the Fourier series, if you are plotting the discrete time for your series.
+
+So again, just to be clear, this is the DFT if you are plotting the four year series of this,
+
+you would have something like this where this is A of minus one, a of zero, a of one, a of two, and so forth.
+
+Except this would now be k, and this would have a value of zero, one, two, three, minus one.
+
+And if you wanted to map these k values to an actual frequency, you would have to multiply by the fundamental.
+
+But this is the discrete time for your series representation. The above plot is the Fourier transform.
+
+So this is your Fourier series. This is for periodic signals.
+
+And I think if we go back to uh was it this one.
+
+And we look at the equation now. So we intuited that right.
+
+Just based on what we know and understand we. So this is the math for it though right.
+
+And you can go through and substitute it and verify it. I show this in the notes.
+
+You'll see that yes, there's a two pi scaling factor that we didn't take into account.
+
+Okay. I want to focus on the concept and where the intuition comes from AKA is our four year series coefficients.
+
+And now these delta functions are again look it's delta of capital omega.
+
+It's a continuous frequency impulse that's now taking those Fourier series coefficients
+
+and positioning in them in time as we kind of reasoned through over here.
+
+So when you look at a question like is X of n periodic, the only way you can have a,
+
+a spectrum of a periodic signal, as if it is some kind of impulse train to your point.
+
+Which means that since I have a continuous spectrum and a lot of non-zero frequencies,
+
+obviously the DFT that we plotted above is not an impulse train.
+
+It's not scaled, right. It's not a sequence of impulse functions.
+
+So therefore it is not possible for x of n to be periodic. So is x of n periodic.
+
+No, because there's no way that what we have above looks like the spectrum that we've plotted below.
+
+Does that make sense to everyone? Okay.
+
+So let's take a look at another property, then see what else we can figure out.
+
+Um, about our signal if my pen would work or not.
+
+We'll just continue, I guess, in fuchsia. All right, let's see.
+
+Is X of N real?
+
+And again I'll give you like, a few a few minutes to think about it.
+
+Maybe like a minute or two. And I want you just as a hint. Think about the conjugation properties and things of that nature.
+
+And this does require, I think, a little bit of math to prove it.
+
+If we go back like okay, let me give you like another kind of thing.
+
+Like if you think about this conjugation and the related properties, we showed that the real part of the Fourier transform itself is an even function.
+
+So really what we need to figure out, since I'm showing you the magnitude and phase, is the magnitude and phase of even or odd function, right.
+
+Because we can observe, we can look at the spectra that I've provided you here.
+
+And actually the magnitude function is even.
+
+Is there a way that we can figure out whether or not the magnitude function is guaranteed to be even?
+
+I mean, if the or you know what conditions are required for the magnitude function to be even.
+
+Remember, the question is asking you for whether it's a real signal.
+
+So you can translate this in your mind as to saying, okay, if it's a real signal, what are the implications on the magnitude?
+
+Could we prove that or derive that somehow? Right?
+
+Because if it's real, then there's no imaginary part. So that means the conjugate and the signal itself must be equal to each other.
+
+In order to be able to calculate a magnitude, we need to know what the real and imaginary parts of the signal are.
+
+So let's, um, let's take the Fourier transform of this.
+
+This will give us x e to the j omega. And from the conjugation property we know that this is equal to this.
+
+Um we need to open this out I think because if we looked at how we proved that the real part of the spectrum
+
+was even before we actually split the X of J Omega overtly into its real and imaginary components,
+
+so we could see that a little bit better. So if I write x of e to the g omega as the real part of x, e to the j omega plus j times the imaginary part.
+
+This is just the left side just opened out a little bit more. That's it.
+
+I can then try to write the right side in terms of the conjugate.
+
+So I'm going to have the real part. So let's apply let's first flip the frequency.
+
+So if I take what's on the left and I flip the frequency I would get this.
+
+Right. But now I need to conjugate it. So to conjugate it I need to flip the sign.
+
+Which means that this now this second term is now going to have a minus sign.
+
+So the conjugation of property has now led us to this result.
+
+So. How did we get the fact that the real property, the real part of the Fourier transform, was even before we looked at this equation and said,
+
+when you have a complex equation, the real parts must equate and the imaginary parts must equate.
+
+And so if the real of x to the omega is equal to the real part of x of E to the minus omega,
+
+by definition of an even function, that means that the Fourier transform must be even right.
+
+So that's how we came up with what was in the box on the first page that we did before.
+
+But now we're concerned with the magnitude and phase.
+
+But that means that we can calculate the magnitude and phase of both sides of this equation and see where it leads us.
+
+So if I calculate the magnitude of what I have on the left right, I'm going to get the real part of x.
+
+Squared plus the imaginary part of x squared.
+
+And similarly this must equal the magnitude of the right hand side.
+
+Right. So this is going to be the real part of x.
+
+E to the minus j omega squared plus the imaginary part of x e to the minus j omega squared.
+
+And you'll see that because this is a function of omega and this is a function of a minus of omega.
+
+And there's the exact same function. It's only the only difference is that the frequencies are flipped again by the definition of even function.
+
+This shows that the magnitude is even. Does everyone see that?
+
+Why that's the case? Because the only difference between the left and right side is that the frequency is flipped at this point.
+
+So as a result of this. The magnitude is even.
+
+So what we've just shown is that for a real signal.
+
+The magnitude is even.
+
+And we can actually go one more step like this is enough to kind of answer the question.
+
+Because we have a magnitude function, we know that it's even. Therefore x of n must be real.
+
+But we can also look at the phase to make sure there's no aberrations there.
+
+Right. What if you had a function for which the phase for which the magnitude is consistent, but then the phase is wacky, right?
+
+Let's verify the phase as well. Let's calculate now the angle of the left hand side.
+
+That would be the inverse tangent of the imaginary part divided by the real part.
+
+So you have imaginary of x of e to the j omega divided by the real of x of e to the j omega.
+
+This must be equal to what we have on the right hand side,
+
+which is the inverse tangent of minus imaginary of x of e to the minus j omega divided by the real of x of e to the minus j omega.
+
+And if we now look at the implications of this, what was the definition of our odd function?
+
+We had to flip it in sign. This minus sign can come out of the tangent inverse.
+
+So we flip it in sine and we flip it in terms of the horizontal axis.
+
+Right. It's a double fold. We have here that double fold.
+
+So as incredible as it might seem from this horrendous equation, what this is actually telling us is that the phase is odd.
+
+So if you have a function whose magnitude is even and whose phase is odd, you have a real signal.
+
+A real time domain signal. And if we look at what we have here, that's exactly what we have.
+
+The angle function is odd. The magnitude function is even, which means that the answer to this question is yes.
+
+X of n is a real signal. As a result of that. Any questions on this so far?
+
+I want to make sure those you don't have to have both of them.
+
+If you have a real signal you're going to have the magnitude is even and the phase is odd.
+
+But you don't have to check both. Yeah. I mean, I'm I guess I'm a little bit paranoid.
+
+I always like it when things line up, but, um, I think, I mean, since this is textbook problems,
+
+I can imagine there being a textbook question where they give you a real magnitude,
+
+and then they give you a wacky phase and it's like, well, I mean, both of them have to hold true, right?
+
+But yes, in real life, because these come together usually if you just see that the magnitude.
+
+They go hand in hand usually. Yeah. But I can imagine that some devious professor out there gives, like, a wacky textbook goblin.
+
+And you got to be careful of those tricky professors. Not me.
+
+[INAUDIBLE], no. I'm talking about other professors. I'm just kidding. All right, so let's let's do one more question.
+
+We kind of already addressed it. We said, um, is x of N even?
+
+Okay. This actually is a good question. We didn't quite address it, but we have most of what we need to address it,
+
+which is if we go back to this right when x of n is even, we know that the Fourier transform must be real.
+
+If we look at our Fourier transform, is our Fourier transform real?
+
+Is it? Being real means that you have no imaginary component.
+
+If you have an imaginary component, you have a phase. So this phase function is telling us that actually the Fourier transform is complex.
+
+Right. Because think about what the implication of this is. Right.
+
+We're saying that x of e to the j omega is equal to some magnitude of x times e to the j angle of x, right?
+
+In order for x of e to the g omega to be purely real, we would need to have zero phase, right?
+
+Because that cosine term is going to open or that complex exponential of the angle is going to open up into a cosine plus j sine.
+
+If the sine is not equal to zero, then you're going to end up having a complex value.
+
+So the existence of that phase function as being non-zero tells us that our Fourier transform is not real, entirely real.
+
+And in order to show that x of n itself is even according to this property, right,
+
+we need to show that the Fourier transform is real, which is not the case.
+
+So as a result, the answer to this question is no.
+
+Uh, because. Um, this x of E to the omega is not purely real.
+
+X has nonzero phase if it was real. All right.
+
+And then we can do one more thing which is to ask.
+
+Does x of n have finite energy?
+
+So whenever someone's asking you something about energy or power or something like that, think Parzival relation.
+
+Because that's what connects these time domain concepts that we defined in the
+
+beginning of the semester with the Fourier transforms that we're looking at right now.
+
+So does X of N have finite energy? Well, let's think about what this means in terms of Parzival.
+
+So Parzival state that if I take the sum in time from n equals zero to infinity.
+
+That this can be calculated in frequency as the integral over two pi of the magnitude of the Fourier transform.
+
+Squared. So this is possible. Well, we know what the shape of our Fourier transform looks like.
+
+And we know that it has a finite value over the entire interval of minus pi to pi.
+
+So we know we don't have to calculate the area. We know that the area is finite though right.
+
+So the area squared is going to be finite.
+
+Integration maps to area. So we know that this is finite for our signal.
+
+So if this is finite that means that x of n yes does have.
+
+Finite energy. Right. Because what I have on the left here is the definition of energy right.
+
+So x of n does have finite energy because we know that the integral of that Fourier transform is finite based on the plot that we're being given.
+
+So yes. Is the answer to this question.
+
+All right. So I think we've covered kind of like a lot of ground.
+
+I'm going to post some more practice problems and study problems for you to take a look at so you can reinforce these concepts along the weekend.
+
+Please get a start on Matlab four.
+
+I think Matlab four and five are not going to be as time consuming as the other homeworks, but obviously if you can knock it out, it's the better.
+
+And we'll reconvene on Tuesday to keep working on Fourier transforms. See you all later.
+
+So it is really awesome that you love math.
+
+Yeah, So it's very rare that I get a student in the class who, when I talk about some of these, master, seems to actually enjoy it.
+
+Most of the time students are like, wow, especially at this time of year.
+
+Yeah. Yeah. It's a I like this type of mass.
+
+It's it's probably like not the one that would say I'm the least one in the morning.
+
+Yeah. So every, every lecture is like okay, that's good to hear.
+
+Yes. How can I help you? I wanted to ask about the exam, but it's more like these questions.
+
+Yeah, sure.
+
+My concern on the composition one, I just blanked and completely messed up the fact that when you scale around or when you shift a ramp function,
+
+you're also supposed to shift to you and wait. Um, can you tell me which problem you're specifically talking about?
+
+The convolution? The Q of T is you have to remember whether you had A or B.
+
+Um, I mean, I'm going to post these things eventually, but it doesn't matter to me.
+
+I mean, my only real question is, does a mistake in pay?
+
+So I messed up the q of t function for the superposition.
+
+And I'm worried that mistake is going to compound or it does compound through all my other parts.
+
+I don't want to get every single part wrong just for a mistake. Okay.
+
+Yeah. So yeah. Some parts. Well yeah.
+
+Yeah. So you might have wrong expressions for this.
+
+You'll lose some points on this part if that's the case. Because conceptually I understood every part of this problem I just I messed up.
+
+So this part is kind of separate from this part B because I've given you the functions.
+
+So you just need to go to box and C of t. And then c is this.
+
+And this one when I set up the rubric. Yeah it's conditioned on whatever you put into a okay perfect.
+
+Because whatever you put into a they're going to greater according to this.
+
+Because the key thing to get points here is to realize that you need to evolve the two and then to understand how to correctly Distribute.
+
+Yeah. So even if you have an area. If there's not many points.
+
+That makes me feel way better. Because I was running my crew. I messed up one thing, and I am about to lose 30 points.
+
+And then this one. I don't know what happened. I really just want to set up the integral.
+
+I didn't do anything past that.
+
+I mean, it's just an integral though, and I wanted to put this question in to just kind of help stitch the dialog of everything we did,
+
+because each of you you're given like brainstorming.
+
+Yeah, I think you're given each of two. You can ask.
+
+Yeah. Right. So do you remember how many class I said the convolution? Is not that just a convolution?
+
+It has meaning in terms of what the system is. Yeah.
+
+So if I tell you that there's a certain impulse response and you're calculating convolution here, the convolution is not just a math operation.
+
+Right. It has implications which means what it means for a system.
+
+So really this question was just trying to reinforce with you The idea that, oh, I know age.
+
+If I know age, yeah, I can just have these universals find us.
+
+So if you wrote, like an integral or something like you, let us get partial credit.
+
+Yeah. Yeah, I'm going to integrate. I can't remember exactly. Yeah.
+
+But that's all that was. You know, that's again one of those questions where I don't want you to go through the math, Brian, blindly, I did.
+
+I want you to think about what all the math means. What I did, I did. Yeah, y of t is equal to h of x of t is you get massive t.
+
+Change of t is equal to h of t. You don't need u of t.
+
+That's technically correct I don't know. Well you should at some point for it.
+
+That problem just I was so thrown off in the beginning from because since I messed up the ramp function, I knew it was wrong.
+
+I was like, I just don't know what I'm doing wrong. Yeah, but it seems like it seems like you might just use a few points here.
+
+You might even see your I mean, what you wrote is correct afterwards. It won't lead you to numerical.
+
+It's still correct. And you'll get points for anything. Right.
+
+I set that up and then I was like, if you don't get points, let me know because it shows that you know what a step response is.
+
+Yeah, right. And then you'll maybe do some points on the first part.
+
+But you should get all the ones in the intermediate part correct. If you do the convolution. And you should not have any chain.
+
+No chain reaction I think. Okay. Yeah. Cool. Gotcha. Thank you so much.
+
+You're very welcome. Yeah. Not just that.
+
+What you did. Yes. Yeah. Yeah. Well, I mean, that was everything on there, right?
+
+Yeah. Okay. So when does your internship start?
+
+It's. 11. I need, like, ten papers, and I need the multiple credits, and then I'll get these earlier.
+
+Is that. Is that it is possible. Um, I don't know.
+
+That's awesome. Yeah. Yes. So, yeah, in general, it is possible.
+
+I mean, the classes. I think I'm out of town from. I don't even know are here.
+
+Uh, it should be no problem to schedule someone who's a huge property again, and it's just a matter of scheduling it.
+
+And I mean, if you can do it on the seventh, I don't know if you're planning to go on the weekend because there's a lot of jet lag involved.
+
+You probably want to go a little bit earlier too, so you can get some energy before you start your job.
+
+So just let me know. Like, you know, anytime after December 1st year after December 1st.
+
+Yeah, I think you would have to either do it like the week before.
+
+So like after the last day of classes, maybe like on a Friday, like if you look at the calendar,
+
+these are, uh, um, so this is our final ladies is gonna do it on the 11th.
+
+On the fourth. Like, it really depends on how early you want to go. Right.
+
+Like, we could do it on the seventh. Do it on the fourth. It could be earlier.
+
+I'm not. Yeah, you have to let me know. No, no.
+
+Yeah. I mean, in terms of our own, our academic calendar should go.
+
+I'm really trying to finish up all the four topics for Thanksgiving.
+
+Yeah, I wrote one lecture after Thanksgiving, and I want that luxury.
+
+Okay, guys. Welcome back. We remind you of everything that we worked on. Yeah.
+
+So that's going to be fun because, I mean, just the way you want to start studying for the final everything.
+
+Yeah, it will help you. I mean, for me, it's thrilling. And then tonight when.
+
+Yeah, just all the time. I have no idea.
+
+Hey, guys. How are you doing? Doing all right. We're one. Green wins. The earliest you get in tomorrow would be.
+
+So that way we can just pick it up and start going. Oh, so I dropped them off in the lab.
+
+Okay, so if you just want to go to the lab, you can pick up the motors there in a little box which is on the table opposite of Lottie's rig.
+
+Okay. Well, actually, so his rig is here, and then there's a table that's like.
+
+I'm so adjacent to it. It's on the other, other side of that, not the other side.
+
+Yeah, yeah, yeah, it's in a little. It's in a little rock so you can pick them up.
+
+Because tomorrow I have a meeting with a company in the morning, and then I have like another seminar,
+
+and I'm probably going to end up having to cancel our group meeting because it's overlapping.
+
+Yeah. No worries. And I feel that we're also in a time of the semester where people are kind of overwhelmed.
+
+Yeah. I don't know how much you really need me talking. Yeah. No worries. You know, because I'm trying to find people, um, as we go along.
+
+So maybe we should try to set up a separate time to meet, though.
+
+If you have things that you want to discuss with them. Okay. I guess that's what I'm saying.
+
+I'll send a note. Yeah. Talk about that. If we're able to get the drone up and running, then we'll start attaching radars to it.
+
+Cool. Like that? Yeah. Yeah. Let me know how it goes. All right. Perfect. Yeah.
+
+Cool. Thank you. My question is kind of. It's about the class. Oh, that's definitely not not important.
+
+I don't know if you're trying to get out of here. Oh, well, I think since there's a class coming in, let me just kind of,
+
+as we talk, pack up my stuff so that the other professor doesn't get mad at me.
+
+I, uh, there's a question on the test, and it was like, take the Fourier transform.
+
+So I wrote out the function with units and ramps, and then I.
+
+Yes, I remember that one before your transforms. Yeah. Just the next problem is the next part said.
+
+Now write out all the answers, like write it out.
+
+With the table and properties. Yes. And then the properties. Right.
+
+But that's like exactly what I did for the first part. So I had the first problem I was thinking you would do for your integrals.
+
+Right. You would just write the for your integrals. I think it's I'm pretty sure like Jordan said, like I bombed the manager real quick.
+
+I told you to not integrate. Uh, well, because I didn't, because it involves integration by parts that might look at it.
+
+This is my guy. Confused. But like, I find the Fourier transform of the signal.
+
+Plot it below to not evaluate the interval. Right. So you're saying you kind of did the same thing for both?
+
+Well, I did this. I didn't read part two before I did this.
+
+So I just you know what I said, right. So that means like don't evaluate the integrals because I also did all the
+
+practice test like it's somewhere I said like don't do the animation in my head,
+
+that name like. But I do it that way. So I did it exactly that way.
+
+And then I got to the next part and I was like, oh my God, like, what do I do?
+
+So I, I like I wish you would have asked. Well, I was in the Delta somewhere, so like, oh, okay, I understand, I understand.
+
+I'm like, okay. In that case there's a couple of ways we can resolve this.
+
+Um, so I like to like, grow like that.
+
+I was really confused. I drew a bunch of arrows. Oh, no, I understand, but there's there's a couple of ways we can address this.
+
+I hope I can just talk to your chest out. I hope I don't sell it that way.
+
+Just because that's that's one of the big problems with Delta.
+
+Like, I give them my phone number. And when I was at University of Alabama, I would get calls.
+
+But for some reason, nobody ever called me here. Um, but it was something like that.
+
+I think we can do something like that. I mean, it's just the nature of the problem is such that it was.
+
+This is what I consider to be like you. Give me a problem. It's like you should just apply the definition and move on, right?
+
+Like, I don't think I need to. Yeah. It's not something that I would expect a lot of students to have an error on.
+
+I guess is what I'm trying to say. So I just I just was I had no clue what to do because I was like, oh my God, like I do.
+
+What will happen is because, um, what will happen is when the go grader,
+
+they they're probably just going to they don't look at the names in their grading so they won't notice.
+
+It's your test. Go. You should go in and then submit like a grade and put in a comment.
+
+They're saying I had to talk to the professor and because of XYZ reason, she agreed to ratio in my test out of 90.
+
+And what we need to do is just calculate how many points back you get.
+
+I'm going to map it back to like a one point scale and just add in those points so that effectively it's graded out of money.
+
+And I guess my other question is there was a there was a question with like where you write out of two of T.
+
+Yeah. Which was fine. Um, but I'm pretty sure the way I defined my I think I defined it right,
+
+but I think the way I defined it made it impossible to convolve at the last step because I talked about problem one.
+
+Yeah, I used, but I gave you Q right. Or it wasn't. It was Z.
+
+It was I you had to define like a function, and I defined it using multiplication of like a Ram and a unit.
+
+And I think it was fine, like legally to define it that way.
+
+But then I got to like the final simplification. And then I was trying to convolve with two like abstracted functions that are multiplied and I it's
+
+so I caution the Tas that sometimes students can solve things differently than we might expect,
+
+and that is correct. We should come up with like a fair way of kind of awarding partial credit to that.
+
+But I think, again, things like that, if you flag it or send me an email, I can take a look at it.
+
+I've also told them, like, if somebody doesn't solve it in a particular way, to like send the team an email so we can all take.
+

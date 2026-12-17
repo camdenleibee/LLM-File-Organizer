@@ -1,0 +1,1233 @@
+[Auto-generated transcript. Edits may have been applied for clarity.]
+My calling has begun. All right.
+
+Good morning. So let's get started. Okay.
+
+So yeah, first of all, welcome back from your fabric.
+
+Yeah. Hopefully, you know, we get some, uh, you know, nice break.
+
+So, anyhow, um, two things I want to talk about first.
+
+The first one is the schedule. So if you look at the schedule, you may notice that there's some change,
+
+because I essentially switched the schedule between, uh, between week 12 and week 13.
+
+So in other words, I delayed the exam two for one week.
+
+So hopefully that would not cause a schedule conflict. Uh, to to you guys, but still, it's a in class exam.
+
+Okay. So the reason for that is, uh, I when I assign all this kind of homework and, you know, this book assignment, all those sort of things.
+
+Uh, I was hoping that gave you a little bit more extra time, uh, to get all this work done.
+
+Uh, such that you will not be hitting the deadline and the exam at the same time.
+
+So that's kind of like a main purpose. But on the other hand, I also think about the topic wise.
+
+Um, I think if you look at the, um, the schedule, uh, because we will not have a final exam.
+
+So some students, they may say, okay. Yeah.
+
+Because those material topics are not going to be tested, uh, in any exam.
+
+So maybe I can just stay in or focus on something else. Okay. Uh, but, uh, nevertheless, I would just, uh, want to highlight that, um,
+
+the topics that are the important data structures that we are going to talk about.
+
+So one is, uh, different type of trees.
+
+So that's the topic we are going to start today. And besides that, after we finish the discussion on trees we will talk about graphs.
+
+So graphs is graphs are very important you know data structure.
+
+So I do want to cover them in the exam.
+
+So that's also another motivation of my change in terms of schedule to include the graphs in the coverage of the second exam.
+
+All right. So that's basically the change of the schedule I want to highlight.
+
+Okay. So any questions comments. Yeah.
+
+So anyhow, you know, that's just a very important note.
+
+You know, if any of, you know, you know, have some schedule conflict, please let me know.
+
+Maybe I can schedule some something like a makeup exam or something like that.
+
+Okay. Yes. Um, beyond project three, is it just going to be the final project, or is there going to be another project?
+
+Yeah. So that's the second, you know, important item I'm going to talk about.
+
+So that's the first, you know, as I said, you know two important things I want to talk about.
+
+The first is about schedule. The second is about the project.
+
+And also I got the questions just in terms of how many projects are we going to have afterwards?
+
+And also what would it be the weight in terms of each project score such that I can figure out what would be the final overall,
+
+you know, the project score, right? So to answer that question, uh, RTA has been working on the spec of the next part of the project.
+
+So after project three. So so far we have three kind of projects.
+
+So the overall goal is still to build a more realistic at least let you know the, the the harness structure.
+
+So the things that we want to include in the subsequent assignment would uh, would be like the command line to give you some additional tools.
+
+And also you need to, uh, to be able to build a guardrail, uh, such that you at least understand.
+
+Okay, uh, it is hardest job to make sure that the two execution, uh,
+
+initiated by a large language model, they should not violate any of those security rules.
+
+Right? So they can not just say, okay, I'm going to delete everything on your hard drive.
+
+You should not allow that. Right. So that's a harness job to make sure.
+
+Okay. Even if it's a large language model, issue this because some kind of rogue large language model.
+
+You type in something and then they may give you the feedback saying okay let's remove everything.
+
+Okay. So it is possible, but it's a honest job to make sure that, you know, all these dangerous comment or these malicious comments will not happen.
+
+Right. Will not be honored. So that's kind of like the guardrail functionality.
+
+And besides that, we also want to at least introduce you to this thing called skills.
+
+Right.
+
+So skills kind of is a way to, uh, kind of, you know, steer your prompt such that, you know, you get a better reply from your large language model.
+
+So those things are we want to include, but depending on how this spec would come out.
+
+So as I said. So these are additional functionality we definitely want to include in your project.
+
+But how would they how would they be distributed, whether they would be just kind of like two smaller projects similar to project 2 or 3,
+
+or we may have just one aggregated a large final project.
+
+So that one has not been finalized yet.
+
+As I said, our team has been working on that. Uh, most likely I would say is too small project is more likely.
+
+That's my preferred way. But we will see how realistic that is because that one indeed.
+
+Adding on to the additional, um, how would I say additional workload for LTA?
+
+Uh, basically he needs to, uh, write scripts to basically test everything, you know, just additional test rather than one set of a large test.
+
+So. But anyhow, putting that aside, so it is possible that as I said, it is possible we have two smaller projects,
+
+and it's also possible we may have one aggregated final project, but putting all together.
+
+The point is, if you look at the weightage of all these projects so we can think about, we may have a total of five even.
+
+Let's see. Okay. We have just one final project.
+
+You still count that one final project as a weightage of two small projects.
+
+So in other words, that hopefully gave you an idea about you have finished 60%.
+
+So let's say okay, if you have submitted a project three, that means you have finished 60% of the overall project.
+
+So there is kind of remaining 40%,
+
+rather that 40% would be assigned as two small projects or one kind of combined project that has not been decided yet.
+
+Okay, so hopefully I answered that question, including how many projects we are looking at.
+
+And as well as, you know, the grades associated with that.
+
+Okay. So any questions comments on that.
+
+Yes. So regarding uh, final exam we won't have a final.
+
+Yeah. We will not have final exam. We can ignore what's on my pack saying that we have a final exam on December 8th.
+
+Yeah. My pack still have that final exam. Uh, you know, the the time is scheduled, but if you look at our, uh, physically,
+
+our course schedule, it's essentially give you time to work on your final project.
+
+Yeah. So we will not have a final exam. Okay.
+
+But we do have the second exam coming up in the middle of November or next month.
+
+All right. So that's basically okay.
+
+So if no other questions let's get back to the uh business.
+
+So let's see. Okay. So so far let's just think about what we have discussed so far right.
+
+So in terms of uh, uh, if you think about what we have learned or what we have discussed in this course.
+
+Right. So we talked about certain C++ language features.
+
+Right. And the important thing, object oriented programing and the motivation and the benefit that we get out of that.
+
+And also we look into the discussion of the modern C++ versus these, you know, the C++ style of development.
+
+And then we dive into all the if you think about right.
+
+That's what we say. If we look at topic wise, what we have discussed, we talk about object oriented programing in C++,
+
+including this thing kind of like okay, the class concept as well as these, you know, modern C++.
+
+In other words, these smart pointers. To help us manage resource or memory.
+
+Right. And then in terms of important data structures.
+
+Right. We talk about a list. Linked list.
+
+Singly linked list a linked list. So on so first right. And then we say building upon the list.
+
+We also implemented things like stack and queue.
+
+Right. And we also talk about. So this one is more about this one is the, uh.
+
+It's a data container. So these are all kind of data containers.
+
+It's ordered. Based on a the insertion order.
+
+Right. So it's a.
+
+It is ordered data, but it's based on the insertion order or it basically say okay, either you insert from the head or insert from the tail.
+
+So that one gives you the ordered because the linked list, you have these ordered data items.
+
+Right. And we also talk about these uh, you know, set uh ADT uh with kind of like unordered.
+
+So this one is mainly about the hash table.
+
+Right. So that's what we have discussed essentially so far.
+
+Okay. So next what we are going to talk about is also part of this set ADT.
+
+But it's ordered. Ordered. Data.
+
+And it's also kind of you can call it a set ADT. But this one ordered is based on.
+
+The data value. Or you know this value can be also you know you can say okay I have user I can use another function to calculate this value.
+
+Uh you know which one which will be used for the sorting purpose.
+
+Okay. So that's basically this one.
+
+And in particular, when we're going to talk about this is the first one would be, uh, this, uh, binary search tree.
+
+And then we will talk about balanced trees. And then we will talk about balanced trees.
+
+And afterwards, afterwards we will talk about the graphs.
+
+So that's kind of like the, you know, the preview of what's going to happen afterwards.
+
+But anyhow today we are going to talk about trees.
+
+And especially the binary trees. Right.
+
+So we see okay how these binary trees When we have some constraints, then they will become the binary search tree.
+
+So, you know tree just in general we say, okay, what is the tree structure?
+
+Is tree structure just like this. We have the parent node.
+
+And the parent node will have, you know, pointers pointing to its uh, the children node.
+
+So this would be for example in this case this would be a three array tree.
+
+In other words, if let's say each node can have up to three children nodes.
+
+So this is the three array tree. So what it means by that is basically just like this right.
+
+But note that each node it can only have it can only have one parent.
+
+It cannot have multiple parent. Okay. So that's a tree okay.
+
+Otherwise it's not not a tree structure. Okay, so that's basically these, uh, you know, this is, uh, the the tree structure.
+
+And in particular, that's what we say. Okay. In our discussion we will focus on binary tree.
+
+So binary tree. What do we mean by binary tree is just like this.
+
+So hopefully it's very intuitive. So this would be a binary tree.
+
+So in other words what is the binary tree. Uh, it is a tree.
+
+It's a tree structure. Uh, each node can have up to two children nodes because it can have just up to two.
+
+So it is typically referred to as left child or right child.
+
+So that's the common convention people use to to say, okay, yeah.
+
+Which part of the branch we are talking about. Okay.
+
+And also just, you know, in all these trees, this one, the the this node is referred to as the root node.
+
+Okay. This one is referred to as root node. And also those nodes in this data structure which have those nodes which have no children nodes.
+
+Those are called leaf nodes. So hopefully it's you know intuitive as I mentioned.
+
+So for example these are kind of like. So this one and this one these are all leaf nodes.
+
+Okay. So that's that's what it means. Okay. So hopefully those are the terms are straightforward to follow.
+
+Okay. And now if you think about this right. So we say okay.
+
+So this is the data structure that we want to model. And if you think about what kind of code can I write to basically model this.
+
+So this one is just like what we have very very similar to a linked list.
+
+So if you think about right so linked list if you recall.
+
+Right. Just to refresh our memory a little bit. So let's say we have you know in terms of a linked list linked list,
+
+what we have is that we have a kind of like a class or a struct, basically say, okay, we have a class and then we define each node.
+
+Right. So each node basically what we have is we have a, you know, kind of a template.
+
+If we we use a template we have something like okay, for example, we say okay, it's a value contained over here.
+
+And then we have a pointer, right. We have a pointer say okay.
+
+So this is a node a pointer next.
+
+Right. So that's basically the the linked list. And we will say I do not want to use the raw pointer.
+
+I want to use more than C++. Then the code would be something like this.
+
+Right. So uh, you know if we use a modern C++ it would be something like this.
+
+So again, don't pay too much attention to my syntax.
+
+It could be totally wrong, but hopefully you get the idea.
+
+So what is going on is we still have this thing right. So this one now changed.
+
+And then we use the unique pointers right. So we use a unique pointers.
+
+And as long as we have our namespace well-defined we say okay it's unique pointer.
+
+Unique pointer. And the type of that unique pointer is a node.
+
+And then we have this thing uh next. Right.
+
+So that's basically you know that's the the linked list.
+
+You know, we define a node. And then uh, based on this node, we can define this class.
+
+We say, okay, so we have a class, uh, basically it's called the linked list.
+
+And the inside of this linked list is nothing.
+
+But we have, uh, you know, if you remember what we are, all we need to have is just a head pointer and a tail, uh, pointer.
+
+Right. So that's our linked list. Uh, the class definition.
+
+Okay. And if you look, you know, I want to use modern C++.
+
+And what is changed is nothing but okay, I have a linked list and then what I have is I also have a unique pointer.
+
+This one is a head pointer.
+
+And then I have a raw pointer. Say okay it's a node tail and it's a raw pointer type is node.
+
+And then it's a tail pointer. And we discuss the why it is arranged in that manner.
+
+Right. So it's kind of like a you know each node that just has a unique owner.
+
+So that's why we have this kind of a smart pointer defined in that way.
+
+Right. So that's basically this linked list.
+
+So as we were saying if you think about okay, so when we try to implement the code to model this tree data structure, especially this binary tree.
+
+So you can say okay all we need to do is okay. Rather than compare to that linked list, we say okay.
+
+Now we focus on binary tree. If it's a binary tree, so what we have to do is essentially very, very similar right.
+
+So we need to define as kind of a node class or a node struct.
+
+Right. So we say okay in this one it's similar. Uh what we have is the node also needs to contain some data.
+
+And if we want to call it a value or you just want to say it's data, it really doesn't matter what you call it.
+
+Right.
+
+And then compared to a linked list, what we need to expand is rather than having a just a single next pointer, we will have kind of two next pointer.
+
+Right. So one is pointing to the left child. One is pointing to the right child.
+
+So as a result why don't we call that accordingly rather than calling them you know next one.
+
+Right. So we say okay Uh, it's basically like this.
+
+So we say, okay, the left child and then node, uh, right child.
+
+So that's basically the, uh, the data structure.
+
+Or, you know, if you use structure or you use a class that's basically the data members that we need to maintain, uh, you know, for each node.
+
+Right. And then in terms of, uh, this tree thing, we say, okay.
+
+Yeah, we define that one based on this node class.
+
+We say, okay, now we have the binary tree. If I just write in this way, what I have is nothing.
+
+But, uh. You know, very, very, very similar to this linked list class, right?
+
+The linked list class is over there. It has two pointers pointing to the header and the pointer to the tail.
+
+And in our binary tree, uh, you know, just to have facilitated some discussion.
+
+How many data members do I need? So what data member do I need?
+
+Just to say, okay, this is the, you know, the the binary tree structure that we want to support.
+
+And we already defined the type for each of these node right.
+
+Including all of them. So now I want to define this binary tree class which is a container for all these nodes.
+
+So what do I have to include in my data members.
+
+So hopefully you can see it's actually not that complicated. It's all you need to have is nothing but.
+
+You know a single data member is sufficient to represent.
+
+Okay. So this would be the data members of your binary tree Class.
+
+Okay, so it's actually the same thing even for like 3 or 3 or all these different areas, you know, with three structures, right.
+
+And you know, maybe one interesting, you know, anyway, before I reach the next point.
+
+Any question on this part to see, okay, why we write the code like this.
+
+And then I would claim this is sufficient for my representation of this tree data structure.
+
+So hopefully you see okay, if you know if I was saying it's good.
+
+So let's move on to the next part just to say now rather than using, uh,
+
+this kind of, uh, you know, the old style of C++ if we want to use smart pointers.
+
+So let's see. Okay. What do we need to, uh, to think about.
+
+Right. So to see if we want to use smart pointers, uh, for this kind of, uh, the, for this kind of the, you know, kind of the logical view of a tree.
+
+Right. So what we can get out of that is, as we were saying, each node, it can only have just one parent.
+
+Right. And the root node just have that root pointer pointing to it.
+
+Right. So each of these node just has a single unique pointer pointing to it.
+
+So that's why very naturally what we do is that we use unique pointers.
+
+And then we say okay, in this case what do we do if we change it to modern C++ style.
+
+Then what we do is that just like this, the tree node again, if you don't, if you don't like this thing you want to highlight, this is a tree node.
+
+You can do this or do whatever you want just to say, okay, this is a class for a tree node rather than a node in a linked list, right?
+
+So in this way we say, okay, we still have our data and then we have this smart pointer which is unique pointer.
+
+Of the type of node. And then this is oops I think my syntax is indeed wrong.
+
+Okay. So it's because it's a it's an object. This is not a pointer okay.
+
+So because it's unique pointer is you know it's an object.
+
+And inside of that object the data field is a pointer right.
+
+So that's basically we say okay this one is left child. And then unique pointer.
+
+Node right child. So that would be my uh you know using the smart pointer.
+
+The practice I would just define my note like that, and then I say, okay.
+
+My binary tree definition. Would it be similar?
+
+Okay. So I will have a unique pointer. It's a unique pointer of this.
+
+This one. And then this is called a root right.
+
+So that's basically you know. Okay.
+
+So that's you know that's what we say. Okay. Yeah. That's the data members that we want to support for these uh, uh, these tree data structure.
+
+Okay. So anyhow any questions so far.
+
+So that's, you know, just some binary tree implementation.
+
+And then if we know other questions, let's talk about the binary search tree.
+
+How would that support ordered. Data set.
+
+Because so far it's just a treat. You know we have not, you know, talk about anything in terms of how we are going to adding the you know,
+
+how you know what exactly the procedure to add the node into it, what properly what the property it needs to follow.
+
+Exactly. Except it just needed to honor this binary tree structure, right.
+
+So now let's talk about binary search tree. The binary search tree.
+
+What is the binary search tree. Is that how it you know, the property it needs to satisfy is nothing but okay for each node.
+
+For each node, it will have some value or some data, whether you want to call it.
+
+And then the requirement is that all its.
+
+Are all the nodes in its left subtree.
+
+So we say okay. In this case let's probably first define what do we mean by a subtree.
+
+So subtree basically okay. Yeah this part is a subtree.
+
+Okay. So this one is a left subtree. So in other words it's kind of you know all the nodes are kind of all the nodes put into two by this left child.
+
+Uh including the node itself as well as its, you know, children or grandchildren whatsoever.
+
+You know, all these descendants from this node would be a left subtree of this guy, right?
+
+And then here I have the right subtree as well.
+
+So the only requirement is that okay. So this one the value of this guy.
+
+The value of this any of this node inside a binary search tree for any node.
+
+So that basically say okay for any node. For any node in a.
+
+A binary search tree is needed to satisfy the following condition.
+
+The condition is this node's value. Would it be greater than all the any of them not are probably any of these nodes.
+
+Value in its a left subtree.
+
+Okay. And then its value will be less than any of these nodes.
+
+It's right subtree.
+
+Okay. So it needs to maintain that order. So again the requirement is yeah for.
+
+For any of these nodes not just this root node for any of these nodes.
+
+So we say okay if we dive further into it. So for any of these nodes.
+
+So for example this guy. Oh it's you know if you look at this value all it's left subtree nodes.
+
+Value would be less than that. And all its right subtrees value will be greater than that okay.
+
+So that's basically the requirement. Okay.
+
+And to give you one example let's see. Okay. Let's uh you know some example.
+
+Maybe a question. So is the following tree.
+
+A binary search tree. Okay, so that's my question.
+
+So I'll give you some example. Okay so let's see. Okay I have some nodes uh being.
+
+Okay. So I have a binary tree. So I'm not going to trick you on that.
+
+So I have indeed a binary tree. So again what do we mean by binary tree is that each node has up to two, uh, children nodes.
+
+Okay. So that's a binary tree. Okay. So let's see.
+
+All right. So I have a binary tree. And then I say okay this guy has a value of for example 50 okay.
+
+And this guy has a value of. It's greater than that.
+
+Let's see okay 70. Okay. So this is why, you know, 80 and then let's see 40, uh, 35, 20, 38 and this guy, uh, 42 and this guy 60.
+
+Okay. So the question is, is this one a valid binary search tree?
+
+Okay. The criteria to check is we need to check all its nodes to make sure that for any of them, this node right all is left subtrees values.
+
+Right. Would it be smaller than the current node value.
+
+And all its all the nodes in its right subtree?
+
+The value would be greater than the current node, so as long as that criteria is satisfied.
+
+So this would be a valid binary search tree.
+
+Okay. So as a result, hopefully you can see this is indeed a valid binary search tree.
+
+Okay, so let me change that example a little bit just to say okay let's do that one a little bit.
+
+Changing the example a little bit. Let's say okay for example this guy.
+
+Right. So this guy if you look at I'm checking out this node right.
+
+So for this node you know we can just go through all of them right.
+
+For this node right. It does not have any children.
+
+So this node is fine. And the same thing for all these leaf nodes really doesn't matter.
+
+And then we say okay for this guy it's left you know left subtrees all these nodes just left subtree, just a single node.
+
+So the value is less than that. And the right subtree. Single node.
+
+So this one is fine. And now we check. We can also just check this one right.
+
+For this node it's also fine because its left subtree value is smaller than that.
+
+And the right subtree you know again single node in the right subtree this value is greater than that.
+
+So that condition is satisfied. And now we say okay for this particular node we say okay for all its left subtrees node right left subtree,
+
+all the values 35, 40, 42 there are smaller than 50.
+
+So that condition is satisfied. But on the other hand this particular guy will violate the condition that for this particular node,
+
+the right subtree, all the nodes in the right subtree should be bigger than that value, right?
+
+So as a result, this one is actually not a valid binary search tree.
+
+Makes sense. So that's basically the concept of a binary search tree.
+
+So hopefully you can see very straightforward. It's just a binary tree.
+
+And with some special constraints in terms of where the where the values can be placed.
+
+So that's the binary search tree. Okay. So that's a condition.
+
+Hopefully we are clear about okay. What is a binary. What is a binary tree.
+
+And what is a binary search tree. Okay. So binary search tree.
+
+As long as the claim is that as long as we follow these kind of criteria, the binary search tree will be a good way to organize the ordered data.
+
+Okay. So why that we say okay, let's talk about some kind of you know why we are the motivation behind this binary search tree.
+
+So why do we care about this? Right. Okay, so binary search tree. It's it is used to maintain ordered data.
+
+Okay. So why it's good.
+
+So let me say okay, let's think about some kind of complexity. Let's say you have a binary search tree.
+
+Right? Uh, let's think about the complexity of the following things.
+
+How about the complexity? Let's go through some exercise, some simple exercise first.
+
+So complexity. Let's see okay. Complexity of this tree.
+
+Let's see. For a tree. For a binary search tree with uh, n nodes.
+
+Okay. So the total number of the nodes inside this binary search tree.
+
+Is capital N okay? And now we say okay for this binary search tree.
+
+What is. The worst case complexity.
+
+And also what is the average. Case complexity.
+
+And again here complexity means the time complexity. There's also you can argue about things like space complexity of.
+
+So in other words, what I'm trying to do is that I want to find the minimum value or let's say, okay, not just minimum.
+
+I can also say the maximum value of all the data inside this data container.
+
+Okay. And all the values I stored in this binary search tree.
+
+What is if I want to get the minimum or the maximum value.
+
+What is the time complexity. Okay. To be more precise, what is the worst case time complexity and what is the average case complexity.
+
+Okay. So let's let's do that. Let's how about we say okay this is the minimum minimum or max.
+
+It really doesn't matter. Either way it's fine. So let's go through this.
+
+How about let's start with the worst case complexity.
+
+So to find the minimum. So what do we do?
+
+Well, maybe we can just, uh, you know, we can also think about the, uh, the best case.
+
+It's all the way around, basically. So worst case. The best case.
+
+Okay. So let's see. Okay. Let's talk about worst case scenario.
+
+So what is the worst case scenario? What is the complexity. So a binary search tree.
+
+So let me give you also another example. Just to say whether the following binary search tree is a valid one or not.
+
+Let's see. Okay. We still talk about these numbers right. Okay. So let's see okay I have this binary search tree.
+
+The question is, is this just the focus on this portion?
+
+Is this one a valid binary search tree or not?
+
+Is this one valid binary search tree or not? Is this a binary tree?
+
+What is the binary tree? So it's kind of tricky, right? What? What is the binary tree?
+
+Binary tree says each node has up to two child or children nodes.
+
+Up to two. Not exactly two. Right. So that's why it's up to two.
+
+So that's why it's still a valid. It is a binary tree, Although it does not look like Binary tree, it looks like a linked list to me, right?
+
+It looks really like a linked list, but it's actually it is a binary tree because according to our definition, it is a binary tree.
+
+And then we say, okay, since it's a binary tree, let's check whether it is a binary search tree.
+
+So again we say okay what is the binary search tree. Binary search tree says we have some additional criteria adding on top of a binary tree.
+
+So that criteria really says look at my you know the subtrees right.
+
+And this guy does not have any all of these nodes.
+
+They don't have any right subtree. So you only need to look at all these left subtrees.
+
+Left subtrees is smaller than the parent node value.
+
+Then yeah it is a valid binary search tree.
+
+Okay. So hopefully from that example you can tell what is the worst case complexity if I want to find the minimum just like in this case,
+
+because all I have just like a linked list. All I have is the head pointer.
+
+A tail pointer in my linked list. Right in my tree. What I have is nothing but the data.
+
+If we look at our implementation right, all we have in my class,
+
+the data member is nothing but a pointer pointing to the root, which is called the root pointer.
+
+Right? So that's all I have. So hopefully from that one you can see what is the what's the case.
+
+Time complexity. So if we use the capital you know the big O notation it would be hopefully you agree with me.
+
+Right. So it's a you know o n complexity.
+
+Yes. You reorder the root so that it runs to 60 on Morgan.
+
+Yes. You know. That's where, you know, you really get into that.
+
+That's where the balancer tree comes into the place. So you do not want to have this weird scenario.
+
+You want to have a balance tree. So you can have always log and complexity.
+
+Yeah. So that's the motivation behind the the balance retreat.
+
+So we talk about different types of binary trees. Balanced trees.
+
+Afterwards out we discussed you know DST. We will talk about others.
+
+So that's good observation. That's exactly the motivation behind that data structure.
+
+Okay. So for this one you can see this is the on complexity the worst case.
+
+But of course you can also argue the best case scenario is always the O one.
+
+Because my my tree is constructed all the way around my, my tree is constructed this way around.
+
+Right. Then, you know, I'm just lucky I access a root and then I say, okay, do you have anything on my smaller?
+
+Smaller basically means you need to follow my, you know, left branch and then you immediately find, okay, my left branch is the numb point.
+
+That means I don't have any left subtree, so I'm done.
+
+Right. So single check. Done. I'm done. So that's why basically the the best case scenario is a one okay.
+
+So that's basically what you get. And now we say okay how about the average case.
+
+So hopefully we already get the answer from the previous question.
+
+The average case complexity. The time complexity is O log.
+
+Phase two n right. So why is that. Because if you just look at this on average.
+
+So hopefully you have some sort of like a balanced tree. And then yeah you have log n.
+
+Yeah. Why is log N. Because if you count, you know, you just you know, you calculate the number of nodes versus.
+
+That's also a good time to introduce this in kind of. This one is typically referred to as height right.
+
+So this is the intuitive terminology. So how would you say okay if I have n nodes.
+
+So what is the height of this average height.
+
+Uh it's it's it's log n wide log n basically you see on the, the balancing tree, the all this node adding together is the first level.
+
+You have one. The second level you have two. The third level you have four.
+
+So on so forth. So in other words you are looking at. You're kind of like looking at this kind of, you know this this would be height.
+
+And then you say, okay, for all these ones the sum would be the capital N.
+
+And then you calculate what is this h. You would get log2 basis right.
+
+So that's basically how you calculate y in my height would be the log two based.
+
+You know, the the total number of nodes. Okay.
+
+So that's basically you know how we calculate these average case complexity.
+
+Okay. So we see okay. Yeah.
+
+For for this other data, although it's all the data we are not really that efficient to get the the minimum or the maximum value.
+
+Okay. So let's see that's the binary search trees property. So let's see what is the another example right.
+
+So okay so this is for these minimum or maximum operation.
+
+So let me repeat the kind of like similar question but for a different operation.
+
+So let's see what I want to do is the following I want to print out I want to get.
+
+So I want to get a sorted list.
+
+Okay. I want to get a sorted list of all the data items maintained in this binary search tree.
+
+Okay. So that's basically, in other words, what I want to do is I want to access all these nodes.
+
+I want to get a sorted list. So from the smallest to the biggest or you say okay, the other way round, I want to get from the biggest to the smallest.
+
+Okay. So either way okay. So now if you look at what is going on is or maybe we can just think about, you know, following that a little bit.
+
+So maybe just take a look, another look at, you know, how would we retrieve the minimum value.
+
+So let's say you have a tree defined. You know, you have a tree structure a binary tree like this.
+
+So if we are asked to write code to retrieve the minimum value.
+
+So what would we do. So they say okay, what do we have in our class.
+
+The data. The data attribute is nothing but attribute which is a pointer is called the root right.
+
+So how do we get our minimum value. What is the code.
+
+Should we write in this binary search tree.
+
+So to retrieve the minimum value starting from root how do we get it.
+
+Yes. Just recursively search the left child for exactly.
+
+Either recursive or just a while loop. While it's you know it's not a pointer, we keep on following.
+
+Okay. You know p equals to p. P equals to p.
+
+Left child right. So that's basically how we do that. Okay. So that's fine.
+
+You know that's basically how you retrieve the minimum value right.
+
+So that's exactly the case. And now we say okay in order to get a sorted list.
+
+So if you look at the sorted list from this one, what would be the kind of like the ideal traversal case.
+
+Would it be something like say I'm going to start from the leftmost kind of like the leftmost leaf child or the leaf node.
+
+Right. I'm going to go this way. Right.
+
+So that would be my Traversal thing.
+
+And we will talk about this traversal in the algorithm exactly later on.
+
+But you know the takeaway, you know, we do not have to go through why it is the case.
+
+But the main takeaway is that this complexity is on.
+
+What it means by that one is with this algorithm, we only need to visit each node once.
+
+We also just need to visit, you know, just following up because its edges edges are n minus one edges.
+
+So its you just need to visit all these things just once.
+
+So that's why the complexity of this operation is on.
+
+And if you think about it because I have n data items, so I have ended items in order to get a sorted list.
+
+That's actually the best you can get. That's the optimal. You cannot get smaller than that because there are n items.
+
+The complexity is on. That's the best you can do. Okay.
+
+So this one basically you see okay, this is the advantage of this binary search tree.
+
+You really get the optimal complexity. If you want to kind of have this type of operation you can get this sorted list.
+
+Okay. So we'll talk about this traversal in a few minutes.
+
+But anyhow this is you know hopefully we get the idea.
+
+We have so far discussed. Right. So we say okay we talk about binary Tree.
+
+We talk about binary search tree. And we talk about some of the motivation behind it.
+
+So now let's see okay let's think about the construction of the binary search tree or construction.
+
+Just similar very very similar to the linked list. How would you construct a binary search tree.
+
+We each time we insert a node just like the the linked list, right?
+
+So each time we just add some, uh, some data value into that linked list.
+
+Because it's container each time we add one. So we gradually grow that linked list.
+
+So here is the same thing. We just gradually, uh, grow this tree by inserting one data item at a time.
+
+Okay. So that's basically how we do it. So in other words, constructing this tree is basically, you know, implemented by this insertion operation.
+
+So insertion basically means that we need to insert. And this would be a member function.
+
+So what do we need to insert is basically this uh uh, you know if we want to use a reference this would be the you know.
+
+Okay. So again my syntax could be totally wrong. But this basically is.
+
+The value or you see, I don't like that I will use data. It's perfectly fine.
+
+So this would be the kind of like the. You know, the member function that we need to support in the A tree class.
+
+So here we say okay the tree class the data attributes is nothing but just the root attribute.
+
+Right. And in terms of member function we need to be able to we need to be able to support insert and the size insert.
+
+Of course we need to be able to support. We say okay, we need to say we need to be able to find whether some data is there or not.
+
+So we say, okay, it's a similar thing. We see whether this data is there or not.
+
+And also you need to be able to support. Okay.
+
+They need to say okay. Yeah, we need to remove some item from this data container.
+
+So in other words, we need to support the member functions such that we can add data items into this data container.
+
+We need to check whether some data item exists in the container or not.
+
+And also we need to be able to support removing some data items from this data container.
+
+So that's a common operations right. So that's a you know these kind of the member functions.
+
+And then now let's think about insert right.
+
+So insert what we have to do. So if you think about it again you can if you have doubts it's very similar to the linked list.
+
+The same we say okay. Yeah. What we have so far is.
+
+That's our kind of like the data attributes. We have the root pointer, right?
+
+It's very similar to the linked list.
+
+We say okay if the root pointer is non pointer it basically means I don't have any data items in the data container.
+
+So all we need to do is just let's do a you know just create a node and then uh, you know,
+
+putting that data into this node and then you know, these two basically unknown pointers.
+
+Right. So that's the kind of like very beginning you need to check if it's, you know, none pointer.
+
+I just insert that one as it is. Right. And if it's not you know, if let's say okay, uh, if my uh, the current node, if I say okay if,
+
+let's say okay, well I want to insert right, I want to insert, but this root is not a null pointer.
+
+So let's think about the case also here in the root. Let's go through one example.
+
+Let's say okay I already have some note. Uh, let's see you insert it.
+
+So let's see. Okay, I have 50 there. And then I say I need you to insert.
+
+For example, I need to insert I have a for example I have an object called three one.
+
+Let's see okay. Just I use t1 I want to insert 40 okay.
+
+So currently T1 already have you can think about in this way T1 initially is empty.
+
+And then I say T1 insert 50. I got this right.
+
+And then I say t1 insert to another value is 40.
+
+And then what I have to do is that okay because 40 is less than 50 right.
+
+So I need to what I need to do is that I need to insert into its left child.
+
+Right. So I need to insert it into its left child because here we say because the reason is 40 is less than 50.
+
+So I need to basically Injured. You can imagine another thing.
+
+Not now. It's not inserting at the root. I need to insert at the root as left child.
+
+And then I say, okay, I need to do this 50. Kind of like that.
+
+So because here you can see because the left child is none pointer.
+
+So that's why we basically say okay I'm going to do this okay.
+
+So we can do another example. Say okay T1 insert for example 42.
+
+So 42 is a similar thing. We say okay because 42 is less than 50 I need to insert into its left child.
+
+And then we say okay it left child. We say okay it's 42. It's greater than 40.
+
+So I need to insert it into its right child. And because right child is now pointer.
+
+So I'm going to create a new one such that it becomes this.
+
+So in other words in order to implement this what we really need is something like this.
+
+I need you to have this thing. I say, okay, I want to say okay, where the I'm going to insert into.
+
+Okay. So I maybe just say okay, so my syntax is wrong.
+
+So that's why I say okay. So this one is where I need to insert into.
+
+And then here as I have my kind of uh the data all the value.
+
+Okay. And all this insertion thing is that this one simply called the implementation of this insert member function is nothing but.
+
+I'm going to start inserting from root okay.
+
+Because root at the beginning is now pointer. So I'm going to create a new pointer.
+
+You know I'm going to create a new node and I'm putting my data there and otherwise I'm going just if you look into this one,
+
+the implementation is nothing but right.
+
+If node is a null pointer.
+
+Basically I need to create. A new node.
+
+Containing data. Right.
+
+And if it's if it's not null pointer. Else we say okay.
+
+What I need to do is if this data is smaller than the current nodes are.
+
+Data. Right. And then I'm going to Insert.
+
+So hopefully you can see this is kind of like a recursive function.
+
+Call I need to do is insert this node's.
+
+Left child data. Right and else if.
+
+Is greater than that I'm going to insert. Node a right child data.
+
+Okay. So that would be kind of like the implementation.
+
+Does that make sense okay. So maybe again let's kind of go through one example just to illustrate.
+
+So this one would be kind of like you know and also you can add a little bit more else else this basically would be the, you know, the the scenario.
+
+This else condition basically shows that this one the case is that the data the current node contains exactly the same data.
+
+Right. So this one basically is the case where the node contains the same data as the one that you want to insert.
+
+Okay. So that one how you process it, you know depending on your application, if you say I do not want to allow duplicates, I simply retrain.
+
+I don't insert because I already find one. Okay. And otherwise if I allow duplicate and then you say okay where the duplicates should show up.
+
+You know, it's up to you to say okay. Yeah, I want to because it's equal sign.
+
+You know, it can show up on the left child or right child. Up to you.
+
+Okay. So that one again, depending on whether you want to allow these duplicates or not.
+
+Okay. So again if you say you do not want to allow it is simply written you do not insert, you do not create any new nodes.
+
+Okay, so that would be the kind of like insertion thing.
+
+And because it's you know, you can see this one is a recursive function call.
+
+Right. So we insert insert it's calling itself.
+
+So this is a recursive function call. Okay.
+
+And hopefully from this structure you can also see how this uh from that discussion hopefully you can see uh.
+
+How can I implement this function. Right.
+
+So in order to find, uh, some.
+
+Right. In order to find this, uh, whether this data container already contains this data value or not.
+
+So what you can do is. Yeah. I'm just to simply say, okay, I'm going to.
+
+Just let's say okay. It's going through one example. So let's see I have this binary search tree.
+
+Okay. So I have for example again I'm using that kind of.
+
+I'm using this kind of example. We say okay let's see okay.
+
+We want to say I want to find. So this is my tree.
+
+So we call it for example this is the root right. So this one is a okay.
+
+So I already have this somehow defined meaning that I have this for example binary search tree.
+
+Binary search tree. This is my class name and I define it as t1 is my object name and I.
+
+Have t1. For example uh insert uh 50 and t1, insert 40 and t1 insert 60.
+
+So on and so forth. Okay, I already finished all this insertion operation such that I constructed this tree.
+
+And now I want to say I want to call this thing I want to say find.
+
+Okay. So maybe I just to be a little bit more precise, I use this one.
+
+I say okay, I want to find for example 100. Okay.
+
+So how would I implement that one. So hopefully you can see okay. Yeah.
+
+In order to see whether this binary tree contains this particular value or not.
+
+So what I need to do is I'm just going to very very similar to the insert, right?
+
+So what I'm going to do is that I'm going to compare with starting from the root node to say, okay, that they do have the same value.
+
+If the same value I say okay, yeah, return true. Right. Because you find the same value.
+
+If it's not the same. I'm going to compare these are 100 greater than 50 or not right.
+
+If it's smaller it must be in its left subtree.
+
+If it's greater it must be in the right subtree. So in our case it's greater.
+
+So I'm going to search. It's a right subtree because I'm searching its right subtree.
+
+I better use a recursive function called because I'm not just searching a node I'm searching its entire subtree.
+
+So I say okay I'm going to search its left subtree right.
+
+It's right subtree because 100 is greater than 50. And now I've been counting this node and basically repeating the same thing until I say okay.
+
+The right subtree is basically a non pointer. So I do not find the match.
+
+So I'm going to return false. Okay. So that's basically, you know, this kind of, uh, implementation of fine operation.
+
+Okay. So hopefully that's not difficult.
+
+Right. So you can see we know we you know, along this one with the tree data structure.
+
+It's a very often to use recursive function calls.
+
+Okay. So this is something I want to highlight. Three also graphs.
+
+The very very common to use recursive function calls.
+
+So why is that. Because from your problem description or from your solution you already see things like a tree and.
+
+Subtree. Right. When you see this is a subtree.
+
+Yeah. It's it's basically you say okay I'm going to repeat the entire thing.
+
+So that's why you know this. You can also see because essentially tree is nothing but a special subtree right.
+
+So subtree to subtree. That's why you have this kind of thing you know.
+
+Okay. This implies I need to use recursion.
+
+Okay. But if you say okay yeah. You know from your kind of like solution in a text, you already give you a hint that,
+
+you know, recursive function calls are very commonly very common in these type of things.
+
+And similar to graph, if you say I have a graph, I need to operate something on the graph.
+
+Okay. And then in order to find my solution, what I need to do is I need to do something on my subgraph.
+
+So that's exactly the hint to say okay. Yeah I have a recursive function call.
+
+Right. So that's kind of the thing. You know, just give you, you know, those hints to say how you write your program?
+
+That's very natural because that's your solution written in text format.
+
+When you convert it into your code, you know, that's how you say, okay, I better use that kind of approach.
+
+Okay. So before we finish in a few minutes,
+
+just want to give you a quick heads up in terms of remove because this is the things are a little bit complicated.
+
+Okay. So and in order to do that we have to probably delete this discussion on remove and to talk about something like a traversal.
+
+And then we talk about remove. Okay. So but just to give you an idea of why we need to take a detour on talking about that.
+
+So let's say okay let's see. Okay I have the similar thing.
+
+I already assuming that I already have this kind of like the tree binary search tree constructed.
+
+So I give you this motivating example. So let's say I have this tree constructed.
+
+Okay. So this is my route. Okay. I have four a over here and 42 over there.
+
+And, uh, let's see, 31 over there. And this guy is 5060 and, uh, 55.
+
+Okay. So removal. Okay. So let's think about removal.
+
+Give you some example. I still call it the T1.
+
+Okay I want to remove something. Okay. So if I want to remove a leaf node piece of cake.
+
+Right. You find it. You you just remove it.
+
+The leaf node is nothing special. Okay. Where the problem happens is that let's think about what if I want to do this?
+
+Okay, so forget about this. This one is easy. Piece of cake. Don't worry about leaf nodes.
+
+So this one I say okay. Leaf node, piece of cake. Don't worry about it, okay?
+
+But let's think about a parent node.
+
+And in this example, how about even. Let's say I want to remove 50.
+
+You should be able to support that right. I want to remove 50. Okay.
+
+So now I want I remove 50. Yeah. What happens to my to my tree I can now simply remove that node.
+
+Right. Remove that node. Now I don't even have a valid I have a root node.
+
+I don't know where that the root pointer would point to. Right. So that's not the value.
+
+The binary tree. I can now simply remove that. So I basically needs to say okay I need to find something and then put it into
+
+my root node such that it's still maintained a valid binary search tree.
+
+But 50 should not show up in this among all these nodes okay.
+
+So in order to do that though, there are multiple possibilities.
+
+Okay. And one possible solution is just from this one the ending result.
+
+One solution is this. Okay. I want to remove 50.
+
+So one solution is this. So after remove 5055 becomes the root.
+
+So this is one solution. And you can check this one.
+
+Would it be a valid binary search tree. So this is one solution.
+
+Solution number one okay. Another solution.
+
+Solution number two is the following.
+
+42 shows up here as a root. And then 40.
+
+And then 31. 60. 55.
+
+This is another solution. But of course, which solution you pick to use eventually based on your code implementation.
+
+Okay. But both of them are valid binary search trees.
+
+And the why we come up with these kind of, you know, two possible solutions.
+
+So that's why we need to take a detour to say, okay, we need to actually find out the sorted list,
+
+because the sorted list tells me that this guy or this guy is next to the data item that I need to remove.
+
+That's why this guy or these 42 or these 55 either is a valid candidate to be promoted into this root node.
+
+In this case, just because we are removing the root node. But anyhow, this one basically applies to any other non leaf nodes.
+
+Okay, so that's also the thing. When we try to pick out some node you need to worry about the subtree right.
+
+So this one just the example of the root node. But the same thing happens to be other nodes because we are just you know working on that subtree.
+
+Okay. So that's basically the discussion that we are going to have next time.
+
+So we will first next time we are going to have a detour talking about how do we retrieve this kind of sorted data list.
+
+And then we talk about how we can implement this remove operation.
+
+So this is a little bit more complex operation in this binary search tree.
+
+Otherwise all these things is, you know, relatively straightforward.
+
+Okay. So with that any questions comments. If not I'll see you guys next time.
+
