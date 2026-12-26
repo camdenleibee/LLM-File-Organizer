@@ -1,6 +1,6 @@
 # How the organizer works
 
-This is my walkthrough of the current build. It previews where files in `sample-files/` would go. For course documents, the preview currently targets the existing `Fall-2026/ECE-309` folder on OneDrive. The files stay in place.
+This is my walkthrough of the file organizer. The dry run previews destinations for files in `sample-files/` and leaves the files in place.
 
 ## Run it
 
@@ -10,17 +10,33 @@ Open a terminal in the project folder with `.venv` active and Ollama running. Th
 python organizer.py
 ```
 
-`sample-files` is a relative path, so Python looks for it in the terminal's current working directory. The ECE 309 path starts from `Path.home()` and points to the course folder itself, which contains `Lectures` and `HW`.
+`sample-files` is a relative path, so Python looks for it in the terminal's current working directory. The lookup starts from the `Fall-2026` folder under the NCSU directory in OneDrive.
+
+**Current checkpoint.** A temporary `return` in `main()` ends the run after it prints the course lookup. The dry-run steps below describe the code that follows that checkpoint.
 
 ## Where to look in the code
 
 | Piece | What it does |
 | --- | --- |
-| `main()` in [organizer.py](organizer.py) | Checks the course folder, scans the sample folder, collects plan entries, and prints the preview. |
+| `main()` in [organizer.py](organizer.py) | Builds and prints the course lookup. The rest of the function scans samples, collects plan entries, and prints the preview. |
+| `build_course_lookup()` in [routing.py](routing.py) | Maps course numbers to the actual folder paths inside one semester. |
 | `rule()` in [organizer.py](organizer.py) | Proposes `Spreadsheets/<filename>` for `.csv` and `.xlsx` files. |
 | `read_excerpt()` in [file_readers.py](file_readers.py) | Uses the lowercase extension to look up a reader in `READERS` and calls it with the file path. |
 | `determine()` in [organizer.py](organizer.py) | Checks the course evidence, asks Ollama for a category and summary, and validates the proposed destination. |
 | `add_review()` in [organizer.py](organizer.py) | Adds a Review entry with a short explanation. |
+
+## Routing variables
+
+| Variable | What it holds | Example |
+| --- | --- | --- |
+| `term_folder` | A `Path` to the semester folder. This is the input to `build_course_lookup()`. | `NCSU/Fall-2026` |
+| `folder` | One item in the semester folder. `folder.name` gives the name that the regex checks. | The full path ending in `ECE-309` |
+| `course_lookup` | A dictionary built once per run. Each key is a course number and each value is the actual folder `Path`. | `"309"` maps to the path ending in `ECE-309` |
+| `course_codes` | A set of all distinct course numbers found in a document's filename and excerpt. It can be empty or contain multiple numbers. | `{"309"}` |
+| `course_code` | A single course number as a string. The folder scan takes it from `match.group(1)`. For a document, I can use it as a lookup key when the set contains exactly one number. | `"309"` |
+| `course_folder` | The full `Path` for one course. This is the folder `determine()` uses to check for a destination such as `Lectures` or `HW`. | The full path ending in `Fall-2026/ECE-309` |
+
+For example, `find_course_codes("Lecture notes for ECE 309")` gives me `{"309"}`. The one course number is `"309"`. Looking up `course_lookup.get("309")` gives me the course folder, with its real spelling on disk. The console prints only its name, `ECE-309`, for readability.
 
 ## Follow one file through the script
 
@@ -32,7 +48,7 @@ python organizer.py
 
 ## What to know about this build
 
-- The saved code only routes course documents into ECE 309 in Fall 2026. The more general `School` and `Receipts` prompt in `determine()` applies when a caller leaves out the course folder. `main()` currently passes the course folder on every model-backed route.
+- The course lookup now finds several courses in Fall 2026. `main()` currently prints that lookup and returns. The classifier further down still uses the ECE 309 check and prompt.
 - The PDF reader's `return` is currently inside its page loop. It usually returns after the first page. If the loop hits `break` before reaching that line, the function can return `None`, which the organizer treats as an empty excerpt.
 - The model can return an unexpected label or format. The preview shows the result of Python's checks, so a summary can sound right while the entry still lands in Review.
 - The warning filter hides the repeated `Ignoring wrong pointing object` message from the PDF reader. Other warnings can still appear.

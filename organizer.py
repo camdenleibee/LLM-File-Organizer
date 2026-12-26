@@ -6,6 +6,7 @@ from ollama import chat
 
 # My file of functions that extracts text from different documents
 from file_readers import ExcerptError, READERS, read_excerpt
+from routing import build_course_lookup, find_course_codes
 
 
 # Function that specifies rule for excel or spreadsheet files
@@ -18,39 +19,33 @@ def rule(child, plan):
       })
 
 # Function that uses ollama to determine the plan for the given file
-def determine(child, plan, excerpt, course_folder= None):
-   if course_folder is not None:
-      course_codes = set(re.findall(
-         r"\bECE[\s_-]*(\d{3})\b",
-         f"{child.name} {excerpt}",
-         flags=re.IGNORECASE,
-      ))
-      if course_codes != {"309"}:
-         codes = ", ".join(sorted(course_codes)) or "none"
-         add_review(child, plan, f"ECE 309 could not be confirmed. Course codes found: {codes}.")
-         return
+def determine(child, plan, excerpt, course_folder= None, course_code=None):
+
+   # Available folder descriptions for Ollama
+   descriptions = {
+    "Lectures": "Lecture slides, lecture notes, and transcripts.",
+    "HW": "Homework prompts, problem sets, and homework solutions.",
+    "Projects": "Project briefs, specifications, and reports.",
+   }
+   # Build the dictionary 
+   available = {
+      label: description
+      for label, description in descriptions.items()
+      if (course_folder / label).is_dir()
+   }
+   rules = "\n".join(f"{label} = {description}" for label, description in available.items())
+   labels = ", ".join([*available, "Review"])
 
    prompt = (
-   "Classify the file using its filename and excerpt. Use the specified names below for classification\n"
-   "School = course materials, lecture transcripts, assignments, or exam notes.\n"
-   "Receipts = proof of purchase or payment, such as an order confirmation.\n"
-   "Review = neither category fits, or the evidence is too limited.\n"
-   "Return one line in this format: - Category | one-sentence summary.\n"
-   "Base the summary only on the excerpt.\n"
-   f"Filename: {child.name}\n"
-   f"Excerpt: {excerpt}\n"
+    f"The course is ECE {course_code}. Classify the document type.\n"
+    f"{rules}\n"
+    "Review = the document type is unclear or has no available folder.\n"
+    f"Choose exactly one label from: {labels}.\n"
+    "Write the label, then |, then one sentence based on the excerpt.\n"
+    f"Filename: {child.name}\n"
+    f"Excerpt: {excerpt}\n"
    )
-
-   if course_folder is not None:
-      prompt = (
-         "Use the filename and excerpt to classify this document for ECE 309 (NC State Course).\n"
-         "Lectures = ECE 309 lecture slides, lecture notes, or transcripts.\n"
-         "HW = ECE 309 homework or assignment materials.\n"
-         "Review = another course, another document type, or unclear course or type.\n"
-         "Return one line: Category | one-sentence summary.\n"
-         f"Filename: {child.name}\n"
-         f"Excerpt: {excerpt}\n"
-      )
+      
    # Get the result from ollama
    response = chat(
       model= "qwen3.5:4b-q4_K_M",
@@ -81,10 +76,10 @@ def determine(child, plan, excerpt, course_folder= None):
 
     if is_caption_export:
         category = "Lectures"
-    elif not separator or category not in {"Lectures", "HW"}:
+    elif not separator or category not in {"Lectures", "HW", "Projects"}:
         category = "Review"
 
-    if category in {"Lectures", "HW"} and (course_folder / category).is_dir():
+    if category in {"Lectures", "HW", "Projects"} and (course_folder / category).is_dir():
         destination = str(course_folder / category / child.name)
     else:
         category = "Review"
@@ -124,14 +119,18 @@ def main():
    print("Dry run: proposed destinations\n")
    plan = [] # List of proposed file moves
 
-   # Get the path of my ECE-309 folder
-   course_folder = (
-    Path.home() / "OneDrive" / "Documents" / "College" / "NCSU"
-    / "Fall-2026" / "ECE-309"
-)
-   if not course_folder.is_dir():
-      raise FileNotFoundError(f"Course folder not found: {course_folder}")
+   # Get the path of Base Directory (Fall 2026)
+   term_folder = (
+    Path.home() / "OneDrive" / "Documents" / "College"
+    / "NCSU" / "Fall-2026"
+   )
 
+   course_lookup = build_course_lookup(term_folder)
+
+   for code, folder in sorted(course_lookup.items()):
+      print(code, "->", folder.name)
+
+   
    for child in folder_to_sort.iterdir():    # Loops and prints the names of my files inside
     if not child.is_file():
        continue
@@ -142,13 +141,33 @@ def main():
     elif child.suffix.lower() in READERS:
        try:
           excerpt = read_excerpt(child)
+
+       # If reading the file throws an error put the file in review folder
        except ExcerptError as error:
           add_review(child, plan, str(error))
           continue
+
+       # No text
        if not excerpt:
           add_review(child, plan, "No readable text found.")
           continue
-       determine(child, plan, excerpt, course_folder=course_folder)
+       
+       course_codes = find_course_codes(f"{child.name} {excerpt}")
+
+       # If the course code does not return a specified value continue 
+       if len(course_codes) !=1:
+          add_review(child, plan, "Could not identify exactly one course")
+          continue
+       course_code = next(iter(course_codes))         # Get the course number
+       course_folder = course_lookup.get(course_code) # Use the course number to get the folder path
+
+       if course_folder is None:
+          add_review(child, plan, f"No folder found for ECE {course_code}.")
+          continue
+       
+       # Use Determine function with ollama to decide where the file should be moved to 
+       determine(child, plan, excerpt, course_folder=course_folder, course_code=course_code)
+       
 
    # If the file is not one of the previously specified formats, place it in a review folder for further review.
     else:
