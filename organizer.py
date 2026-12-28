@@ -4,9 +4,12 @@ import re
 import logging
 from ollama import chat
 
-# My file of functions that extracts text from different documents
+# My functions that extracts text from different documents
 from file_readers import ExcerptError, READERS, read_excerpt
+
+# Helper functions
 from routing import build_course_lookup, find_course_codes
+from try_move import move_one
 
 
 # Function that specifies rule for excel or spreadsheet files
@@ -92,11 +95,15 @@ def determine(child, plan, excerpt, course_folder= None, course_code=None):
    # Add the details to the plan
    plan.append({
          "filename": child.name,
+         "source": str(child.resolve()),
          "category": category,
          "destination": destination,
          "summary": summary,
          "ollama_seconds": ollama_seconds,
          })
+
+
+
 
 def add_review(child, plan, reason):
    plan.append({
@@ -167,7 +174,8 @@ def main():
        
        # Use Determine function with ollama to decide where the file should be moved to 
        determine(child, plan, excerpt, course_folder=course_folder, course_code=course_code)
-       
+   
+       # Dec
 
    # If the file is not one of the previously specified formats, place it in a review folder for further review.
     else:
@@ -178,8 +186,8 @@ def main():
           })
 
    # Give each file its own block so long paths and summaries are easier to read.
-   for entry in plan:
-      print(f"{entry['filename']} [{entry['category']}]")
+   for number, entry in enumerate(plan, start=1):
+      print(f"{number}. {entry['filename']} [{entry['category']}]")
       print(f"  Destination: {entry['destination']}")
 
       summary = entry.get("summary")
@@ -192,6 +200,16 @@ def main():
          print(f"  Ollama time: {seconds:.2f} s")
       print()
 
+   # Ask user which file they want to move
+   choice = input("Enter a file number to move, or press Enter to stop: ").strip()
+
+   if choice.isdecimal() and 1 <= int(choice) <= len(plan):
+      entry = plan[int(choice) - 1]
+
+      if entry["category"] == "Review" or not entry.get("source"):
+         print("This entry has no approved move available.")
+      else:
+         move_one(entry)
 
 
 if __name__ == "__main__":
